@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "veriledger"
+version = "0.1.0"
+description = "Compares the figures of a draft with annual reports (10-K) and proves each answer"
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic==2.14.4",
+  "httpx==0.29.0",
+  "lxml==6.2.1",
+  "numpy==2.4.6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "ruff==0.17.8"]
+
+[project.scripts]
+veriledger = "veriledger.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"veriledger.draft" = ["page.html", "page.js"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S307", "S102"]
+
+[tool.ruff.lint.pycodestyle]
+max-line-length = 125
+
+[tool.ruff.lint.per-file-ignores]  # long lines of HTML, XML and sample text
+"src/veriledger/draft/report.py" = ["E501"]
+"src/veriledger/draft/prove.py" = ["E501"]  # the prompts
+"samples/make.py" = ["E501"]
+"tests/test_draft.py" = ["E501"]

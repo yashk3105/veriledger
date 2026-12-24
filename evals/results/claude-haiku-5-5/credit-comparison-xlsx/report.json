@@ -1,0 +1,5445 @@
+{
+ "draft": {
+  "name": "credit-comparison.xlsx",
+  "sha256": "ce72b9e1cd6de9399f3d93a096219c9f404a61052af4fb2736c432882ad79ecc",
+  "notes": []
+ },
+ "created": "2026-12-24",
+ "model": "claude-haiku-5-5",
+ "model_calls": 4,
+ "seal": "bf849a153e1f2e70fe4b51b1c170c992931f60b98beec63c56726a14d71ee829",
+ "answer": "Don't send it yet: 16 of 67 figures are wrong, 7 need a person, 1 looks right but must be read.",
+ "counts": {
+  "found": 67,
+  "wrong": 16,
+  "looks wrong": 0,
+  "needs a person": 7,
+  "looks right": 1,
+  "right": 43,
+  "not checked": 0
+ },
+ "filings": [
+  {
+   "company": "Microsoft",
+   "form": "10-K",
+   "accession": "0001193125-26-323660",
+   "period_end": "2026-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+   "sha256": "ccd2728b0fbe9be93070cb085c55d57acf986acf277ccbc7308d66bcea2f86bd"
+  },
+  {
+   "company": "Microsoft",
+   "form": "10-K",
+   "accession": "0000950170-24-087843",
+   "period_end": "2024-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+   "sha256": "eb377289c9f3bc3ad67bdbbf7d89cb7b4965e3e49ba27e67f9c765d2bf68b312"
+  },
+  {
+   "company": "General Electric",
+   "form": "10-K",
+   "accession": "0000040545-25-000015",
+   "period_end": "2024-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm",
+   "sha256": "63af12ba15e4373f116a1f4a6d47a906e410e595b9a1936fddc30c932a879e75"
+  },
+  {
+   "company": "General Electric",
+   "form": "10-K",
+   "accession": "0000040545-24-000027",
+   "period_end": "2023-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000027/ge-20231231.htm",
+   "sha256": "cd3e545a8a56b7e2c18c795ca0642d577dd4db81193bd2b90b0bfefce537e788"
+  },
+  {
+   "company": "3M",
+   "form": "10-K",
+   "accession": "0000066740-26-000014",
+   "period_end": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm",
+   "sha256": "63e0927decabeb17c4a888db796bc515774092587022391356c77db2a97acfce"
+  },
+  {
+   "company": "3M",
+   "form": "10-K",
+   "accession": "0000066740-25-000006",
+   "period_end": "2024-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674025000006/mmm-20241231.htm",
+   "sha256": "2ebc0fff77d8d5b947b31aacd8bde5420720729fecbee8ba6854e4aebdb83263"
+  },
+  {
+   "company": "Procter & Gamble",
+   "form": "10-K",
+   "accession": "0000080424-26-000103",
+   "period_end": "2026-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm",
+   "sha256": "167c7cbfa0411ce0358545b84f975cc180aeeecbddd7122609494c2f4d1cf869"
+  },
+  {
+   "company": "Altria",
+   "form": "10-K",
+   "accession": "0000764180-26-000017",
+   "period_end": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm",
+   "sha256": "91a6a5fd32dd4991a4996ddd997a2c8db69b76d3500031136686f17c50161902"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "form": "10-K",
+   "accession": "0001628280-26-008131",
+   "period_end": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+   "sha256": "828c4ee7756e9d969a42aa4a1b18f546d05414f81259ece4e43524de54b4812e"
+  },
+  {
+   "company": "Apple",
+   "form": "10-K",
+   "accession": "0000320193-26-000026",
+   "period_end": "2026-09-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "sha256": "d66ab4f8f1ad14004021b92f85ca81ccf760563b6363620737e67188ca77513a"
+  },
+  {
+   "company": "TJX",
+   "form": "10-K",
+   "accession": "0000109198-26-000008",
+   "period_end": "2026-01-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm",
+   "sha256": "beabb465773d65df5938ca8c759745d9356dc43a8cfffdb1f75f5d47ff41d3c5"
+  },
+  {
+   "company": "Coca-Cola",
+   "form": "10-K",
+   "accession": "0001628280-26-010047",
+   "period_end": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm",
+   "sha256": "be48f080ff9bdf7537065828a86dacd2373449211de03e5e9761be65dd91544d"
+  }
+ ],
+ "figures": [
+  {
+   "id": 1,
+   "place": "Sheet “Leverage”, cell C5",
+   "printed": "10,932",
+   "value": "10932000000",
+   "status": "wrong",
+   "correction": "12,602",
+   "reason": null,
+   "look_at": null,
+   "sentence": "10,932",
+   "model_says": "The draft shows only long-term debt, but total debt is current plus long-term: 1,670 + 10,932 = 12,602.",
+   "sum": "1,670+10,932 = 12,602",
+   "used": [
+    {
+     "amount": "1,670",
+     "row": "Short-term borrowings and current portion of long-term debt",
+     "when": "December 31, 2025",
+     "report": "3M 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheet",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    },
+    {
+     "amount": "10,932",
+     "row": "Long-term debt",
+     "when": "December 31, 2025",
+     "report": "3M 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheet",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Short-term borrowings and current portion of long-term debt | $1,670 | $1,919",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Short-term borrowings and current portion of long-term debt",
+         "cells": [
+          "$1,670",
+          "$1,919"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(Dollars in millions, except per share amount)",
+       "heads": [
+        "December 31, 2025",
+        "December 31, 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "1670"
+     ],
+     "section": "Consolidated Balance Sheet",
+     "filing": "3M 10-K for the year to 2025-12-31",
+     "accession": "0000066740-26-000014",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    },
+    {
+     "quote": "Long-term debt | 10,932 | 11,125",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Long-term debt",
+         "cells": [
+          "10,932",
+          "11,125"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(Dollars in millions, except per share amount)",
+       "heads": [
+        "December 31, 2025",
+        "December 31, 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "10932"
+     ],
+     "section": "Consolidated Balance Sheet",
+     "filing": "3M 10-K for the year to 2025-12-31",
+     "accession": "0000066740-26-000014",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "place": "Sheet “Leverage”, cell D5",
+   "printed": "5,235",
+   "value": "5235000000",
+   "status": "right",
+   "correction": "5,235",
+   "reason": null,
+   "look_at": null,
+   "sentence": "5,235",
+   "model_says": "The balance sheet shows cash and cash equivalents of 5,235 at December 31, 2025.",
+   "sum": "5,235 = 5,235",
+   "used": [
+    {
+     "amount": "5,235",
+     "row": "Cash and cash equivalents",
+     "when": "December 31, 2025",
+     "report": "3M 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheet",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Cash and cash equivalents | $5,235 | $5,600",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Cash and cash equivalents",
+         "cells": [
+          "$5,235",
+          "$5,600"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(Dollars in millions, except per share amount)",
+       "heads": [
+        "December 31, 2025",
+        "December 31, 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "5235"
+     ],
+     "section": "Consolidated Balance Sheet",
+     "filing": "3M 10-K for the year to 2025-12-31",
+     "accession": "0000066740-26-000014",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "place": "Sheet “Leverage”, cell E5",
+   "printed": "5,697",
+   "value": "5697000000",
+   "status": "wrong",
+   "correction": "7,367",
+   "reason": null,
+   "look_at": null,
+   "sentence": "5,697",
+   "model_says": "Net debt is total debt less cash, 12,602 - 5,235 = 7,367; the draft started from long-term debt only and got 5,697.",
+   "sum": "1,670+10,932-5,235 = 7,367",
+   "used": [
+    {
+     "amount": "1,670",
+     "row": "Short-term borrowings and current portion of long-term debt",
+     "when": "December 31, 2025",
+     "report": "3M 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheet",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    },
+    {
+     "amount": "10,932",
+     "row": "Long-term debt",
+     "when": "December 31, 2025",
+     "report": "3M 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheet",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    },
+    {
+     "amount": "5,235",
+     "row": "Cash and cash equivalents",
+     "when": "December 31, 2025",
+     "report": "3M 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheet",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Short-term borrowings and current portion of long-term debt | $1,670 | $1,919",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Short-term borrowings and current portion of long-term debt",
+         "cells": [
+          "$1,670",
+          "$1,919"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(Dollars in millions, except per share amount)",
+       "heads": [
+        "December 31, 2025",
+        "December 31, 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "1670"
+     ],
+     "section": "Consolidated Balance Sheet",
+     "filing": "3M 10-K for the year to 2025-12-31",
+     "accession": "0000066740-26-000014",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    },
+    {
+     "quote": "Long-term debt | 10,932 | 11,125",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Long-term debt",
+         "cells": [
+          "10,932",
+          "11,125"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(Dollars in millions, except per share amount)",
+       "heads": [
+        "December 31, 2025",
+        "December 31, 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "10932"
+     ],
+     "section": "Consolidated Balance Sheet",
+     "filing": "3M 10-K for the year to 2025-12-31",
+     "accession": "0000066740-26-000014",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    },
+    {
+     "quote": "Cash and cash equivalents | $5,235 | $5,600",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Cash and cash equivalents",
+         "cells": [
+          "$5,235",
+          "$5,600"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(Dollars in millions, except per share amount)",
+       "heads": [
+        "December 31, 2025",
+        "December 31, 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "5235"
+     ],
+     "section": "Consolidated Balance Sheet",
+     "filing": "3M 10-K for the year to 2025-12-31",
+     "accession": "0000066740-26-000014",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "place": "Sheet “Leverage”, cell F5",
+   "printed": "2,306",
+   "value": "2306000000",
+   "status": "right",
+   "correction": "2,306",
+   "reason": null,
+   "look_at": null,
+   "sentence": "2,306",
+   "model_says": "The cash flow statement shows net cash provided by operating activities of 2,306 for 2025.",
+   "sum": "2,306 = 2,306",
+   "used": [
+    {
+     "amount": "2,306",
+     "row": "Net cash provided by (used in) operating activities",
+     "when": "2025",
+     "report": "3M 10-K for the year to 2025-12-31",
+     "section": "Consolidated Statement of Cash Flows(a)",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net cash provided by (used in) operating activities | 2,306 | 1,819 | 6,680",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net cash provided by (used in) operating activities",
+         "cells": [
+          "2,306",
+          "1,819",
+          "6,680"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(Millions)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "2306"
+     ],
+     "section": "Consolidated Statement of Cash Flows(a)",
+     "filing": "3M 10-K for the year to 2025-12-31",
+     "accession": "0000066740-26-000014",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "place": "Sheet “Leverage”, cell G5",
+   "printed": "2.47",
+   "value": "2470000.00",
+   "status": "wrong",
+   "correction": "3.19",
+   "reason": null,
+   "look_at": null,
+   "sentence": "2.47",
+   "model_says": "Net debt of 7,367 over operating cash flow of 2,306 is 3.19 times; the draft's 2.47 comes from the wrong net debt of 5,697.",
+   "sum": "(1,670+10,932-5,235)/2,306 = 3.195",
+   "used": [
+    {
+     "amount": "1,670",
+     "row": "Short-term borrowings and current portion of long-term debt",
+     "when": "December 31, 2025",
+     "report": "3M 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheet",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    },
+    {
+     "amount": "10,932",
+     "row": "Long-term debt",
+     "when": "December 31, 2025",
+     "report": "3M 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheet",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    },
+    {
+     "amount": "5,235",
+     "row": "Cash and cash equivalents",
+     "when": "December 31, 2025",
+     "report": "3M 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheet",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    },
+    {
+     "amount": "2,306",
+     "row": "Net cash provided by (used in) operating activities",
+     "when": "2025",
+     "report": "3M 10-K for the year to 2025-12-31",
+     "section": "Consolidated Statement of Cash Flows(a)",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Short-term borrowings and current portion of long-term debt | $1,670 | $1,919",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Short-term borrowings and current portion of long-term debt",
+         "cells": [
+          "$1,670",
+          "$1,919"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(Dollars in millions, except per share amount)",
+       "heads": [
+        "December 31, 2025",
+        "December 31, 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "1670"
+     ],
+     "section": "Consolidated Balance Sheet",
+     "filing": "3M 10-K for the year to 2025-12-31",
+     "accession": "0000066740-26-000014",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    },
+    {
+     "quote": "Long-term debt | 10,932 | 11,125",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Long-term debt",
+         "cells": [
+          "10,932",
+          "11,125"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(Dollars in millions, except per share amount)",
+       "heads": [
+        "December 31, 2025",
+        "December 31, 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "10932"
+     ],
+     "section": "Consolidated Balance Sheet",
+     "filing": "3M 10-K for the year to 2025-12-31",
+     "accession": "0000066740-26-000014",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    },
+    {
+     "quote": "Cash and cash equivalents | $5,235 | $5,600",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Cash and cash equivalents",
+         "cells": [
+          "$5,235",
+          "$5,600"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(Dollars in millions, except per share amount)",
+       "heads": [
+        "December 31, 2025",
+        "December 31, 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "5235"
+     ],
+     "section": "Consolidated Balance Sheet",
+     "filing": "3M 10-K for the year to 2025-12-31",
+     "accession": "0000066740-26-000014",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    },
+    {
+     "quote": "Net cash provided by (used in) operating activities | 2,306 | 1,819 | 6,680",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net cash provided by (used in) operating activities",
+         "cells": [
+          "2,306",
+          "1,819",
+          "6,680"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(Millions)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "2306"
+     ],
+     "section": "Consolidated Statement of Cash Flows(a)",
+     "filing": "3M 10-K for the year to 2025-12-31",
+     "accession": "0000066740-26-000014",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "place": "Sheet “Leverage”, cell C6",
+   "printed": "2,869",
+   "value": "2869000000",
+   "status": "right",
+   "correction": "2,869",
+   "reason": null,
+   "look_at": null,
+   "sentence": "2,869",
+   "model_says": "Balance sheet carrying amounts of 999 current and 1,870 long-term give 2,869; the note's 2,878 is before 9 of issuance costs.",
+   "sum": "999+1,870 = 2,869",
+   "used": [
+    {
+     "amount": "999",
+     "row": "Current portion of long-term debt",
+     "when": "January 31, 2026",
+     "report": "TJX 10-K for the year to 2026-01-31",
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    },
+    {
+     "amount": "1,870",
+     "row": "Long-term debt",
+     "when": "January 31, 2026",
+     "report": "TJX 10-K for the year to 2026-01-31",
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Current portion of long-term debt | 999 | —",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Current portion of long-term debt",
+         "cells": [
+          "999",
+          "—"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "",
+       "heads": [
+        "January 31, 2026",
+        "February 1, 2025"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "999"
+     ],
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "filing": "TJX 10-K for the year to 2026-01-31",
+     "accession": "0000109198-26-000008",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    },
+    {
+     "quote": "Long-term debt | 1,870 | 2,866",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Long-term debt",
+         "cells": [
+          "1,870",
+          "2,866"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "",
+       "heads": [
+        "January 31, 2026",
+        "February 1, 2025"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "1870"
+     ],
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "filing": "TJX 10-K for the year to 2026-01-31",
+     "accession": "0000109198-26-000008",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "place": "Sheet “Leverage”, cell D6",
+   "printed": "6,230",
+   "value": "6230000000",
+   "status": "right",
+   "correction": "6,230",
+   "reason": null,
+   "look_at": null,
+   "sentence": "6,230",
+   "model_says": "The balance sheet shows cash and cash equivalents of 6,230 at January 31, 2026.",
+   "sum": "6,230 = 6,230",
+   "used": [
+    {
+     "amount": "6,230",
+     "row": "Cash and cash equivalents",
+     "when": "January 31, 2026",
+     "report": "TJX 10-K for the year to 2026-01-31",
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Cash and cash equivalents | $6,230 | $5,335",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Cash and cash equivalents",
+         "cells": [
+          "$6,230",
+          "$5,335"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "",
+       "heads": [
+        "January 31, 2026",
+        "February 1, 2025"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "6230"
+     ],
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "filing": "TJX 10-K for the year to 2026-01-31",
+     "accession": "0000109198-26-000008",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "place": "Sheet “Leverage”, cell E6",
+   "printed": "(3,361)",
+   "value": "-3361000000",
+   "status": "right",
+   "correction": "3,361",
+   "reason": null,
+   "look_at": null,
+   "sentence": "(3,361)",
+   "model_says": "Debt of 2,869 less cash of 6,230 is net cash of 3,361, shown in brackets as the draft has it.",
+   "sum": "999+1,870-6,230 = -3,361",
+   "used": [
+    {
+     "amount": "999",
+     "row": "Current portion of long-term debt",
+     "when": "January 31, 2026",
+     "report": "TJX 10-K for the year to 2026-01-31",
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    },
+    {
+     "amount": "1,870",
+     "row": "Long-term debt",
+     "when": "January 31, 2026",
+     "report": "TJX 10-K for the year to 2026-01-31",
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    },
+    {
+     "amount": "6,230",
+     "row": "Cash and cash equivalents",
+     "when": "January 31, 2026",
+     "report": "TJX 10-K for the year to 2026-01-31",
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Current portion of long-term debt | 999 | —",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Current portion of long-term debt",
+         "cells": [
+          "999",
+          "—"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "",
+       "heads": [
+        "January 31, 2026",
+        "February 1, 2025"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "999"
+     ],
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "filing": "TJX 10-K for the year to 2026-01-31",
+     "accession": "0000109198-26-000008",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    },
+    {
+     "quote": "Long-term debt | 1,870 | 2,866",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Long-term debt",
+         "cells": [
+          "1,870",
+          "2,866"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "",
+       "heads": [
+        "January 31, 2026",
+        "February 1, 2025"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "1870"
+     ],
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "filing": "TJX 10-K for the year to 2026-01-31",
+     "accession": "0000109198-26-000008",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    },
+    {
+     "quote": "Cash and cash equivalents | $6,230 | $5,335",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Cash and cash equivalents",
+         "cells": [
+          "$6,230",
+          "$5,335"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "",
+       "heads": [
+        "January 31, 2026",
+        "February 1, 2025"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "6230"
+     ],
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "filing": "TJX 10-K for the year to 2026-01-31",
+     "accession": "0000109198-26-000008",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "place": "Sheet “Leverage”, cell F6",
+   "printed": "6,874",
+   "value": "6874000000",
+   "status": "right",
+   "correction": "6,874",
+   "reason": null,
+   "look_at": null,
+   "sentence": "6,874",
+   "model_says": "The cash flow statement shows net cash provided by operating activities of 6,874 for fiscal 2026.",
+   "sum": "6,874 = 6,874",
+   "used": [
+    {
+     "amount": "6,874",
+     "row": "Net cash provided by operating activities",
+     "when": "January 31, 2026",
+     "report": "TJX 10-K for the year to 2026-01-31",
+     "section": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net cash provided by operating activities | 6,874 | 6,116 | 6,057",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net cash provided by operating activities",
+         "cells": [
+          "6,874",
+          "6,116",
+          "6,057"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "",
+       "heads": [
+        "January 31, 2026",
+        "February 1, 2025",
+        "February 3, 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "6874"
+     ],
+     "section": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+     "filing": "TJX 10-K for the year to 2026-01-31",
+     "accession": "0000109198-26-000008",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "place": "Sheet “Leverage”, cell G6",
+   "printed": "(0.49)",
+   "value": "-490000.00",
+   "status": "right",
+   "correction": "0.49",
+   "reason": null,
+   "look_at": null,
+   "sentence": "(0.49)",
+   "model_says": "Net cash of 3,361 over operating cash flow of 6,874 is 0.49 times, which matches the draft's (0.49) at two decimals.",
+   "sum": "(999+1,870-6,230)/6,874 = -0.489",
+   "used": [
+    {
+     "amount": "999",
+     "row": "Current portion of long-term debt",
+     "when": "January 31, 2026",
+     "report": "TJX 10-K for the year to 2026-01-31",
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    },
+    {
+     "amount": "1,870",
+     "row": "Long-term debt",
+     "when": "January 31, 2026",
+     "report": "TJX 10-K for the year to 2026-01-31",
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    },
+    {
+     "amount": "6,230",
+     "row": "Cash and cash equivalents",
+     "when": "January 31, 2026",
+     "report": "TJX 10-K for the year to 2026-01-31",
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    },
+    {
+     "amount": "6,874",
+     "row": "Net cash provided by operating activities",
+     "when": "January 31, 2026",
+     "report": "TJX 10-K for the year to 2026-01-31",
+     "section": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Current portion of long-term debt | 999 | —",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Current portion of long-term debt",
+         "cells": [
+          "999",
+          "—"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "",
+       "heads": [
+        "January 31, 2026",
+        "February 1, 2025"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "999"
+     ],
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "filing": "TJX 10-K for the year to 2026-01-31",
+     "accession": "0000109198-26-000008",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    },
+    {
+     "quote": "Long-term debt | 1,870 | 2,866",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Long-term debt",
+         "cells": [
+          "1,870",
+          "2,866"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "",
+       "heads": [
+        "January 31, 2026",
+        "February 1, 2025"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "1870"
+     ],
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "filing": "TJX 10-K for the year to 2026-01-31",
+     "accession": "0000109198-26-000008",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    },
+    {
+     "quote": "Cash and cash equivalents | $6,230 | $5,335",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Cash and cash equivalents",
+         "cells": [
+          "$6,230",
+          "$5,335"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "",
+       "heads": [
+        "January 31, 2026",
+        "February 1, 2025"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "6230"
+     ],
+     "section": "CONSOLIDATED BALANCE SHEETS",
+     "filing": "TJX 10-K for the year to 2026-01-31",
+     "accession": "0000109198-26-000008",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    },
+    {
+     "quote": "Net cash provided by operating activities | 6,874 | 6,116 | 6,057",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net cash provided by operating activities",
+         "cells": [
+          "6,874",
+          "6,116",
+          "6,057"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "",
+       "heads": [
+        "January 31, 2026",
+        "February 1, 2025",
+        "February 3, 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "6874"
+     ],
+     "section": "CONSOLIDATED STATEMENTS OF CASH FLOWS",
+     "filing": "TJX 10-K for the year to 2026-01-31",
+     "accession": "0000109198-26-000008",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "place": "Sheet “Leverage”, cell C7",
+   "printed": "25,709",
+   "value": "25709000000",
+   "status": "right",
+   "correction": "25,709",
+   "reason": null,
+   "look_at": null,
+   "sentence": "25,709",
+   "model_says": "Current 1,569 plus long-term 24,140 gives total debt of 25,709; Altria had no short-term borrowings.",
+   "sum": "1,569+24,140 = 25,709",
+   "used": [
+    {
+     "amount": "1,569",
+     "row": "Current portion of long-term debt",
+     "when": "2025",
+     "report": "Altria 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheets (Continued)",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    },
+    {
+     "amount": "24,140",
+     "row": "Long-term debt",
+     "when": "2025",
+     "report": "Altria 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheets (Continued)",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Current portion of long-term debt | $1,569 | $1,527",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Current portion of long-term debt",
+         "cells": [
+          "$1,569",
+          "$1,527"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "at December 31,",
+       "heads": [
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "1569"
+     ],
+     "section": "Consolidated Balance Sheets (Continued)",
+     "filing": "Altria 10-K for the year to 2025-12-31",
+     "accession": "0000764180-26-000017",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    },
+    {
+     "quote": "Long-term debt | 24,140 | 23,399",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Long-term debt",
+         "cells": [
+          "24,140",
+          "23,399"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "at December 31,",
+       "heads": [
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "24140"
+     ],
+     "section": "Consolidated Balance Sheets (Continued)",
+     "filing": "Altria 10-K for the year to 2025-12-31",
+     "accession": "0000764180-26-000017",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "place": "Sheet “Leverage”, cell D7",
+   "printed": "4,474",
+   "value": "4474000000",
+   "status": "right",
+   "correction": "4,474",
+   "reason": null,
+   "look_at": null,
+   "sentence": "4,474",
+   "model_says": "The balance sheet shows cash and cash equivalents of 4,474 at December 31, 2025.",
+   "sum": "4,474 = 4,474",
+   "used": [
+    {
+     "amount": "4,474",
+     "row": "Cash and cash equivalents",
+     "when": "2025",
+     "report": "Altria 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheets",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Cash and cash equivalents | $4,474 | $3,127",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Cash and cash equivalents",
+         "cells": [
+          "$4,474",
+          "$3,127"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "at December 31,",
+       "heads": [
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "4474"
+     ],
+     "section": "Consolidated Balance Sheets",
+     "filing": "Altria 10-K for the year to 2025-12-31",
+     "accession": "0000764180-26-000017",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "place": "Sheet “Leverage”, cell E7",
+   "printed": "21,235",
+   "value": "21235000000",
+   "status": "right",
+   "correction": "21,235",
+   "reason": null,
+   "look_at": null,
+   "sentence": "21,235",
+   "model_says": "Total debt of 25,709 less cash of 4,474 gives net debt of 21,235.",
+   "sum": "1,569+24,140-4,474 = 21,235",
+   "used": [
+    {
+     "amount": "1,569",
+     "row": "Current portion of long-term debt",
+     "when": "2025",
+     "report": "Altria 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheets (Continued)",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    },
+    {
+     "amount": "24,140",
+     "row": "Long-term debt",
+     "when": "2025",
+     "report": "Altria 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheets (Continued)",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    },
+    {
+     "amount": "4,474",
+     "row": "Cash and cash equivalents",
+     "when": "2025",
+     "report": "Altria 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheets",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Current portion of long-term debt | $1,569 | $1,527",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Current portion of long-term debt",
+         "cells": [
+          "$1,569",
+          "$1,527"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "at December 31,",
+       "heads": [
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "1569"
+     ],
+     "section": "Consolidated Balance Sheets (Continued)",
+     "filing": "Altria 10-K for the year to 2025-12-31",
+     "accession": "0000764180-26-000017",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    },
+    {
+     "quote": "Long-term debt | 24,140 | 23,399",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Long-term debt",
+         "cells": [
+          "24,140",
+          "23,399"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "at December 31,",
+       "heads": [
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "24140"
+     ],
+     "section": "Consolidated Balance Sheets (Continued)",
+     "filing": "Altria 10-K for the year to 2025-12-31",
+     "accession": "0000764180-26-000017",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    },
+    {
+     "quote": "Cash and cash equivalents | $4,474 | $3,127",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Cash and cash equivalents",
+         "cells": [
+          "$4,474",
+          "$3,127"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "at December 31,",
+       "heads": [
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "4474"
+     ],
+     "section": "Consolidated Balance Sheets",
+     "filing": "Altria 10-K for the year to 2025-12-31",
+     "accession": "0000764180-26-000017",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "place": "Sheet “Leverage”, cell F7",
+   "printed": "9,920",
+   "value": "9920000000",
+   "status": "wrong",
+   "correction": "9,290",
+   "reason": null,
+   "look_at": null,
+   "sentence": "9,920",
+   "model_says": "The cash flow statement shows 9,290 for 2025; the draft's 9,920 transposes two digits.",
+   "sum": "9,290 = 9,290",
+   "used": [
+    {
+     "amount": "9,290",
+     "row": "Net cash provided by (used in) operating activities",
+     "when": "2025",
+     "report": "Altria 10-K for the year to 2025-12-31",
+     "section": "Consolidated Statements of Cash Flows",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net cash provided by (used in) operating activities | 9,290 | 8,753 | 9,287",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net cash provided by (used in) operating activities",
+         "cells": [
+          "9,290",
+          "8,753",
+          "9,287"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "for the years ended December 31,",
+       "heads": [
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "9290"
+     ],
+     "section": "Consolidated Statements of Cash Flows",
+     "filing": "Altria 10-K for the year to 2025-12-31",
+     "accession": "0000764180-26-000017",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "place": "Sheet “Leverage”, cell G7",
+   "printed": "2.14",
+   "value": "2140000.00",
+   "status": "wrong",
+   "correction": "2.29",
+   "reason": null,
+   "look_at": null,
+   "sentence": "2.14",
+   "model_says": "Net debt of 21,235 over operating cash flow of 9,290 is 2.29 times; the draft's 2.14 used the mistyped 9,920.",
+   "sum": "(1,569+24,140-4,474)/9,290 = 2.286",
+   "used": [
+    {
+     "amount": "1,569",
+     "row": "Current portion of long-term debt",
+     "when": "2025",
+     "report": "Altria 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheets (Continued)",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    },
+    {
+     "amount": "24,140",
+     "row": "Long-term debt",
+     "when": "2025",
+     "report": "Altria 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheets (Continued)",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    },
+    {
+     "amount": "4,474",
+     "row": "Cash and cash equivalents",
+     "when": "2025",
+     "report": "Altria 10-K for the year to 2025-12-31",
+     "section": "Consolidated Balance Sheets",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    },
+    {
+     "amount": "9,290",
+     "row": "Net cash provided by (used in) operating activities",
+     "when": "2025",
+     "report": "Altria 10-K for the year to 2025-12-31",
+     "section": "Consolidated Statements of Cash Flows",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Current portion of long-term debt | $1,569 | $1,527",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Current portion of long-term debt",
+         "cells": [
+          "$1,569",
+          "$1,527"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "at December 31,",
+       "heads": [
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "1569"
+     ],
+     "section": "Consolidated Balance Sheets (Continued)",
+     "filing": "Altria 10-K for the year to 2025-12-31",
+     "accession": "0000764180-26-000017",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    },
+    {
+     "quote": "Long-term debt | 24,140 | 23,399",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Long-term debt",
+         "cells": [
+          "24,140",
+          "23,399"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "at December 31,",
+       "heads": [
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "24140"
+     ],
+     "section": "Consolidated Balance Sheets (Continued)",
+     "filing": "Altria 10-K for the year to 2025-12-31",
+     "accession": "0000764180-26-000017",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    },
+    {
+     "quote": "Cash and cash equivalents | $4,474 | $3,127",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Cash and cash equivalents",
+         "cells": [
+          "$4,474",
+          "$3,127"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "at December 31,",
+       "heads": [
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "4474"
+     ],
+     "section": "Consolidated Balance Sheets",
+     "filing": "Altria 10-K for the year to 2025-12-31",
+     "accession": "0000764180-26-000017",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    },
+    {
+     "quote": "Net cash provided by (used in) operating activities | 9,290 | 8,753 | 9,287",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net cash provided by (used in) operating activities",
+         "cells": [
+          "9,290",
+          "8,753",
+          "9,287"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "for the years ended December 31,",
+       "heads": [
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "9290"
+     ],
+     "section": "Consolidated Statements of Cash Flows",
+     "filing": "Altria 10-K for the year to 2025-12-31",
+     "accession": "0000764180-26-000017",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "place": "Sheet “P&G segments”, cell B5",
+   "printed": "3,473",
+   "value": "3473000000",
+   "status": "right",
+   "correction": "3,473",
+   "reason": null,
+   "look_at": null,
+   "sentence": "3,473",
+   "model_says": "The segment note gives Beauty earnings before income taxes of 3,473 for fiscal 2026.",
+   "sum": "3,473 = 3,473",
+   "used": [
+    {
+     "amount": "3,473",
+     "row": "Earnings/(loss) before income taxes",
+     "when": "Beauty",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Earnings/(loss) before income taxes | 3,473 | 1,966 | 3,163 | 7,290 | 5,145 | (660) | 20,377",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Earnings/(loss) before income taxes",
+         "cells": [
+          "3,473",
+          "1,966",
+          "3,163",
+          "7,290",
+          "5,145",
+          "(660)",
+          "20,377"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "3473"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "place": "Sheet “P&G segments”, cell C5",
+   "printed": "21.7",
+   "value": "21.7",
+   "status": "right",
+   "correction": "21.68%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "21.7",
+   "model_says": "Beauty's 3,473 on net sales of 16,023 is 21.7%.",
+   "sum": "3,473/16,023*100 = 21.675",
+   "used": [
+    {
+     "amount": "3,473",
+     "row": "Earnings/(loss) before income taxes",
+     "when": "Beauty",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "amount": "16,023",
+     "row": "Net sales",
+     "when": "Beauty",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Earnings/(loss) before income taxes | 3,473 | 1,966 | 3,163 | 7,290 | 5,145 | (660) | 20,377",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Earnings/(loss) before income taxes",
+         "cells": [
+          "3,473",
+          "1,966",
+          "3,163",
+          "7,290",
+          "5,145",
+          "(660)",
+          "20,377"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "3473"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "quote": "Net sales | $16,023 | $6,918 | $12,456 | $30,314 | $20,401 | $919 | $87,032",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net sales",
+         "cells": [
+          "$16,023",
+          "$6,918",
+          "$12,456",
+          "$30,314",
+          "$20,401",
+          "$919",
+          "$87,032"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "16023"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "place": "Sheet “P&G segments”, cell B6",
+   "printed": "1,966",
+   "value": "1966000000",
+   "status": "right",
+   "correction": "1,966",
+   "reason": null,
+   "look_at": null,
+   "sentence": "1,966",
+   "model_says": "The segment note gives Grooming earnings before income taxes of 1,966 for fiscal 2026.",
+   "sum": "1,966 = 1,966",
+   "used": [
+    {
+     "amount": "1,966",
+     "row": "Earnings/(loss) before income taxes",
+     "when": "Grooming",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Earnings/(loss) before income taxes | 3,473 | 1,966 | 3,163 | 7,290 | 5,145 | (660) | 20,377",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Earnings/(loss) before income taxes",
+         "cells": [
+          "3,473",
+          "1,966",
+          "3,163",
+          "7,290",
+          "5,145",
+          "(660)",
+          "20,377"
+         ],
+         "used": [
+          1
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "1966"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "place": "Sheet “P&G segments”, cell C6",
+   "printed": "22.1",
+   "value": "22.1",
+   "status": "wrong",
+   "correction": "28.4%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "22.1",
+   "model_says": "Grooming's 1,966 on net sales of 6,918 is 28.4%, not 22.1%.",
+   "sum": "1,966/6,918*100 = 28.419",
+   "used": [
+    {
+     "amount": "1,966",
+     "row": "Earnings/(loss) before income taxes",
+     "when": "Grooming",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "amount": "6,918",
+     "row": "Net sales",
+     "when": "Grooming",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Earnings/(loss) before income taxes | 3,473 | 1,966 | 3,163 | 7,290 | 5,145 | (660) | 20,377",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Earnings/(loss) before income taxes",
+         "cells": [
+          "3,473",
+          "1,966",
+          "3,163",
+          "7,290",
+          "5,145",
+          "(660)",
+          "20,377"
+         ],
+         "used": [
+          1
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "1966"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "quote": "Net sales | $16,023 | $6,918 | $12,456 | $30,314 | $20,401 | $919 | $87,032",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net sales",
+         "cells": [
+          "$16,023",
+          "$6,918",
+          "$12,456",
+          "$30,314",
+          "$20,401",
+          "$919",
+          "$87,032"
+         ],
+         "used": [
+          1
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "6918"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "place": "Sheet “P&G segments”, cell B7",
+   "printed": "2,404",
+   "value": "2404000000",
+   "status": "wrong",
+   "correction": "3,163",
+   "reason": null,
+   "look_at": null,
+   "sentence": "2,404",
+   "model_says": "Health Care's earnings before income taxes is 3,163; the draft's 2,404 is its net earnings.",
+   "sum": "3,163 = 3,163",
+   "used": [
+    {
+     "amount": "3,163",
+     "row": "Earnings/(loss) before income taxes",
+     "when": "Health Care",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Earnings/(loss) before income taxes | 3,473 | 1,966 | 3,163 | 7,290 | 5,145 | (660) | 20,377",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Earnings/(loss) before income taxes",
+         "cells": [
+          "3,473",
+          "1,966",
+          "3,163",
+          "7,290",
+          "5,145",
+          "(660)",
+          "20,377"
+         ],
+         "used": [
+          2
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "3163"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "place": "Sheet “P&G segments”, cell C7",
+   "printed": "19.3",
+   "value": "19.3",
+   "status": "wrong",
+   "correction": "25.4%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "19.3",
+   "model_says": "Health Care's 3,163 before-tax earnings on net sales of 12,456 is 25.4%; the draft's 19.3% used net earnings of 2,404.",
+   "sum": "3,163/12,456*100 = 25.393",
+   "used": [
+    {
+     "amount": "3,163",
+     "row": "Earnings/(loss) before income taxes",
+     "when": "Health Care",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "amount": "12,456",
+     "row": "Net sales",
+     "when": "Health Care",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Earnings/(loss) before income taxes | 3,473 | 1,966 | 3,163 | 7,290 | 5,145 | (660) | 20,377",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Earnings/(loss) before income taxes",
+         "cells": [
+          "3,473",
+          "1,966",
+          "3,163",
+          "7,290",
+          "5,145",
+          "(660)",
+          "20,377"
+         ],
+         "used": [
+          2
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "3163"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "quote": "Net sales | $16,023 | $6,918 | $12,456 | $30,314 | $20,401 | $919 | $87,032",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net sales",
+         "cells": [
+          "$16,023",
+          "$6,918",
+          "$12,456",
+          "$30,314",
+          "$20,401",
+          "$919",
+          "$87,032"
+         ],
+         "used": [
+          2
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "12456"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "place": "Sheet “P&G segments”, cell B8",
+   "printed": "7,290",
+   "value": "7290000000",
+   "status": "right",
+   "correction": "7,290",
+   "reason": null,
+   "look_at": null,
+   "sentence": "7,290",
+   "model_says": "Fabric & Home Care earnings before income taxes is 7,290 for fiscal 2026.",
+   "sum": "7,290 = 7,290",
+   "used": [
+    {
+     "amount": "7,290",
+     "row": "Earnings/(loss) before income taxes",
+     "when": "Fabric & Home Care",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Earnings/(loss) before income taxes | 3,473 | 1,966 | 3,163 | 7,290 | 5,145 | (660) | 20,377",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Earnings/(loss) before income taxes",
+         "cells": [
+          "3,473",
+          "1,966",
+          "3,163",
+          "7,290",
+          "5,145",
+          "(660)",
+          "20,377"
+         ],
+         "used": [
+          3
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "7290"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "place": "Sheet “P&G segments”, cell C8",
+   "printed": "24.0",
+   "value": "24.0",
+   "status": "right",
+   "correction": "24.05%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "24.0",
+   "model_says": "Fabric & Home Care's 7,290 on net sales of 30,314 is 24.0%.",
+   "sum": "7,290/30,314*100 = 24.048",
+   "used": [
+    {
+     "amount": "7,290",
+     "row": "Earnings/(loss) before income taxes",
+     "when": "Fabric & Home Care",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "amount": "30,314",
+     "row": "Net sales",
+     "when": "Fabric & Home Care",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Earnings/(loss) before income taxes | 3,473 | 1,966 | 3,163 | 7,290 | 5,145 | (660) | 20,377",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Earnings/(loss) before income taxes",
+         "cells": [
+          "3,473",
+          "1,966",
+          "3,163",
+          "7,290",
+          "5,145",
+          "(660)",
+          "20,377"
+         ],
+         "used": [
+          3
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "7290"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "quote": "Net sales | $16,023 | $6,918 | $12,456 | $30,314 | $20,401 | $919 | $87,032",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net sales",
+         "cells": [
+          "$16,023",
+          "$6,918",
+          "$12,456",
+          "$30,314",
+          "$20,401",
+          "$919",
+          "$87,032"
+         ],
+         "used": [
+          3
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "30314"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "place": "Sheet “P&G segments”, cell B9",
+   "printed": "5,145",
+   "value": "5145000000",
+   "status": "right",
+   "correction": "5,145",
+   "reason": null,
+   "look_at": null,
+   "sentence": "5,145",
+   "model_says": "Baby, Feminine & Family Care earnings before income taxes is 5,145 for fiscal 2026.",
+   "sum": "5,145 = 5,145",
+   "used": [
+    {
+     "amount": "5,145",
+     "row": "Earnings/(loss) before income taxes",
+     "when": "Baby, Feminine & Family Care",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Earnings/(loss) before income taxes | 3,473 | 1,966 | 3,163 | 7,290 | 5,145 | (660) | 20,377",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Earnings/(loss) before income taxes",
+         "cells": [
+          "3,473",
+          "1,966",
+          "3,163",
+          "7,290",
+          "5,145",
+          "(660)",
+          "20,377"
+         ],
+         "used": [
+          4
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "5145"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "place": "Sheet “P&G segments”, cell C9",
+   "printed": "25.2",
+   "value": "25.2",
+   "status": "right",
+   "correction": "25.22%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "25.2",
+   "model_says": "Baby, Feminine & Family Care's 5,145 on net sales of 20,401 is 25.2%.",
+   "sum": "5,145/20,401*100 = 25.219",
+   "used": [
+    {
+     "amount": "5,145",
+     "row": "Earnings/(loss) before income taxes",
+     "when": "Baby, Feminine & Family Care",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "amount": "20,401",
+     "row": "Net sales",
+     "when": "Baby, Feminine & Family Care",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Earnings/(loss) before income taxes | 3,473 | 1,966 | 3,163 | 7,290 | 5,145 | (660) | 20,377",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Earnings/(loss) before income taxes",
+         "cells": [
+          "3,473",
+          "1,966",
+          "3,163",
+          "7,290",
+          "5,145",
+          "(660)",
+          "20,377"
+         ],
+         "used": [
+          4
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "5145"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "quote": "Net sales | $16,023 | $6,918 | $12,456 | $30,314 | $20,401 | $919 | $87,032",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net sales",
+         "cells": [
+          "$16,023",
+          "$6,918",
+          "$12,456",
+          "$30,314",
+          "$20,401",
+          "$919",
+          "$87,032"
+         ],
+         "used": [
+          4
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "20401"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "place": "Sheet “P&G segments”, cell B10",
+   "printed": "20,377",
+   "value": "20377000000",
+   "status": "looks right",
+   "correction": "20,377",
+   "reason": null,
+   "look_at": "Which one is meant? The filing gives this figure, but inside the draft the 5 rows above add up to 20,278, not to 20,377.",
+   "sentence": "20,377",
+   "model_says": "Total company earnings before income taxes of $20,377 million for fiscal 2026 matches the segment note, where the total includes Corporate's loss.",
+   "sum": "20,377 = 20,377",
+   "used": [
+    {
+     "amount": "20,377",
+     "row": "Earnings/(loss) before income taxes",
+     "when": "Total Company",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Earnings/(loss) before income taxes | 3,473 | 1,966 | 3,163 | 7,290 | 5,145 | (660) | 20,377",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Earnings/(loss) before income taxes",
+         "cells": [
+          "3,473",
+          "1,966",
+          "3,163",
+          "7,290",
+          "5,145",
+          "(660)",
+          "20,377"
+         ],
+         "used": [
+          6
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "20377"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "place": "Sheet “P&G segments”, cell C10",
+   "printed": "23.4",
+   "value": "23.4",
+   "status": "right",
+   "correction": "23.41%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "23.4",
+   "model_says": "20,377 divided by 87,032 net sales is 23.41%, which rounds to the drafted 23.4%.",
+   "sum": "20,377/87,032*100 = 23.413",
+   "used": [
+    {
+     "amount": "20,377",
+     "row": "Earnings/(loss) before income taxes",
+     "when": "Total Company",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "amount": "87,032",
+     "row": "Net sales",
+     "when": "Total Company",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Earnings/(loss) before income taxes | 3,473 | 1,966 | 3,163 | 7,290 | 5,145 | (660) | 20,377",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Earnings/(loss) before income taxes",
+         "cells": [
+          "3,473",
+          "1,966",
+          "3,163",
+          "7,290",
+          "5,145",
+          "(660)",
+          "20,377"
+         ],
+         "used": [
+          6
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "20377"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "quote": "Net sales | $16,023 | $6,918 | $12,456 | $30,314 | $20,401 | $919 | $87,032",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net sales",
+         "cells": [
+          "$16,023",
+          "$6,918",
+          "$12,456",
+          "$30,314",
+          "$20,401",
+          "$919",
+          "$87,032"
+         ],
+         "used": [
+          6
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "87032"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "place": "Sheet “JPM segments”, cell B5",
+   "printed": "18,245",
+   "value": "18245000000",
+   "status": "right",
+   "correction": "18,245",
+   "reason": null,
+   "look_at": null,
+   "sentence": "18,245",
+   "model_says": "Consumer & Community Banking net income of $18,245 million in 2025 matches the managed-basis segment table.",
+   "sum": "18,245 = 18,245",
+   "used": [
+    {
+     "amount": "18,245",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net income | 18,245 | 17,603 | 21,232 | 27,761 | 24,846 | 20,272 | 6,522 | 5,421 | 5,227",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "18,245",
+          "17,603",
+          "21,232",
+          "27,761",
+          "24,846",
+          "20,272",
+          "6,522",
+          "5,421",
+          "5,227"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "18245"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "place": "Sheet “JPM segments”, cell C5",
+   "printed": "3.6",
+   "value": "3.6",
+   "status": "right",
+   "correction": "3.65%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "3.6",
+   "model_says": "18,245 against 17,603 in 2024 is a rise of 3.65%, which rounds to the drafted 3.6%.",
+   "sum": "(18,245/17,603-1)*100 = 3.647",
+   "used": [
+    {
+     "amount": "18,245",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    },
+    {
+     "amount": "17,603",
+     "row": "Net income",
+     "when": "2024",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net income | 18,245 | 17,603 | 21,232 | 27,761 | 24,846 | 20,272 | 6,522 | 5,421 | 5,227",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "18,245",
+          "17,603",
+          "21,232",
+          "27,761",
+          "24,846",
+          "20,272",
+          "6,522",
+          "5,421",
+          "5,227"
+         ],
+         "used": [
+          0,
+          1
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "18245"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "place": "Sheet “JPM segments”, cell D5",
+   "printed": "32.0",
+   "value": "32.0",
+   "status": "right",
+   "correction": "31.98%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "32.0",
+   "model_says": "18,245 of the firm's 57,048 is 31.98%, which rounds to the drafted 32.0%.",
+   "sum": "18,245/57,048*100 = 31.982",
+   "used": [
+    {
+     "amount": "18,245",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    },
+    {
+     "amount": "57,048",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net income | 18,245 | 17,603 | 21,232 | 27,761 | 24,846 | 20,272 | 6,522 | 5,421 | 5,227",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "18,245",
+          "17,603",
+          "21,232",
+          "27,761",
+          "24,846",
+          "20,272",
+          "6,522",
+          "5,421",
+          "5,227"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "18245"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    },
+    {
+     "quote": "Net income | 4,520 | 10,601 | 2,821 | 57,048 | 58,471 | 49,552",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "4,520",
+          "10,601",
+          "2,821",
+          "57,048",
+          "58,471",
+          "49,552"
+         ],
+         "used": [
+          3
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "57048"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "place": "Sheet “JPM segments”, cell B6",
+   "printed": "27,761",
+   "value": "27761000000",
+   "status": "right",
+   "correction": "27,761",
+   "reason": null,
+   "look_at": null,
+   "sentence": "27,761",
+   "model_says": "Commercial & Investment Bank net income of $27,761 million in 2025 matches the managed-basis segment table.",
+   "sum": "27,761 = 27,761",
+   "used": [
+    {
+     "amount": "27,761",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net income | 18,245 | 17,603 | 21,232 | 27,761 | 24,846 | 20,272 | 6,522 | 5,421 | 5,227",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "18,245",
+          "17,603",
+          "21,232",
+          "27,761",
+          "24,846",
+          "20,272",
+          "6,522",
+          "5,421",
+          "5,227"
+         ],
+         "used": [
+          3
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "27761"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "place": "Sheet “JPM segments”, cell C6",
+   "printed": "11.7",
+   "value": "11.7",
+   "status": "right",
+   "correction": "11.73%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "11.7",
+   "model_says": "27,761 against 24,846 in 2024 is a rise of 11.73%, which rounds to the drafted 11.7%.",
+   "sum": "(27,761/24,846-1)*100 = 11.732",
+   "used": [
+    {
+     "amount": "27,761",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    },
+    {
+     "amount": "24,846",
+     "row": "Net income",
+     "when": "2024",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net income | 18,245 | 17,603 | 21,232 | 27,761 | 24,846 | 20,272 | 6,522 | 5,421 | 5,227",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "18,245",
+          "17,603",
+          "21,232",
+          "27,761",
+          "24,846",
+          "20,272",
+          "6,522",
+          "5,421",
+          "5,227"
+         ],
+         "used": [
+          3,
+          4
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "27761"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "place": "Sheet “JPM segments”, cell D6",
+   "printed": "52.8",
+   "value": "52.8",
+   "status": "wrong",
+   "correction": "48.7%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "52.8",
+   "model_says": "The share is 27,761 of 57,048, which is 48.66% and so 48.7%, not 52.8%.",
+   "sum": "27,761/57,048*100 = 48.663",
+   "used": [
+    {
+     "amount": "27,761",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    },
+    {
+     "amount": "57,048",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net income | 18,245 | 17,603 | 21,232 | 27,761 | 24,846 | 20,272 | 6,522 | 5,421 | 5,227",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "18,245",
+          "17,603",
+          "21,232",
+          "27,761",
+          "24,846",
+          "20,272",
+          "6,522",
+          "5,421",
+          "5,227"
+         ],
+         "used": [
+          3
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "27761"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    },
+    {
+     "quote": "Net income | 4,520 | 10,601 | 2,821 | 57,048 | 58,471 | 49,552",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "4,520",
+          "10,601",
+          "2,821",
+          "57,048",
+          "58,471",
+          "49,552"
+         ],
+         "used": [
+          3
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "57048"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "place": "Sheet “JPM segments”, cell B7",
+   "printed": "6,522",
+   "value": "6522000000",
+   "status": "right",
+   "correction": "6,522",
+   "reason": null,
+   "look_at": null,
+   "sentence": "6,522",
+   "model_says": "Asset & Wealth Management net income of $6,522 million in 2025 matches the managed-basis segment table.",
+   "sum": "6,522 = 6,522",
+   "used": [
+    {
+     "amount": "6,522",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net income | 18,245 | 17,603 | 21,232 | 27,761 | 24,846 | 20,272 | 6,522 | 5,421 | 5,227",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "18,245",
+          "17,603",
+          "21,232",
+          "27,761",
+          "24,846",
+          "20,272",
+          "6,522",
+          "5,421",
+          "5,227"
+         ],
+         "used": [
+          6
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "6522"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "place": "Sheet “JPM segments”, cell C7",
+   "printed": "16.9",
+   "value": "16.9",
+   "status": "wrong",
+   "correction": "20.3%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "16.9",
+   "model_says": "The change is 6,522 against 5,421, a rise of 20.31%, not the 16.9% drafted.",
+   "sum": "(6,522/5,421-1)*100 = 20.31",
+   "used": [
+    {
+     "amount": "6,522",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    },
+    {
+     "amount": "5,421",
+     "row": "Net income",
+     "when": "2024",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net income | 18,245 | 17,603 | 21,232 | 27,761 | 24,846 | 20,272 | 6,522 | 5,421 | 5,227",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "18,245",
+          "17,603",
+          "21,232",
+          "27,761",
+          "24,846",
+          "20,272",
+          "6,522",
+          "5,421",
+          "5,227"
+         ],
+         "used": [
+          6,
+          7
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "6522"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "place": "Sheet “JPM segments”, cell D7",
+   "printed": "11.4",
+   "value": "11.4",
+   "status": "right",
+   "correction": "11.43%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "11.4",
+   "model_says": "6,522 of the firm's 57,048 is 11.43%, which rounds to the drafted 11.4%.",
+   "sum": "6,522/57,048*100 = 11.432",
+   "used": [
+    {
+     "amount": "6,522",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    },
+    {
+     "amount": "57,048",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net income | 18,245 | 17,603 | 21,232 | 27,761 | 24,846 | 20,272 | 6,522 | 5,421 | 5,227",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "18,245",
+          "17,603",
+          "21,232",
+          "27,761",
+          "24,846",
+          "20,272",
+          "6,522",
+          "5,421",
+          "5,227"
+         ],
+         "used": [
+          6
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "6522"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    },
+    {
+     "quote": "Net income | 4,520 | 10,601 | 2,821 | 57,048 | 58,471 | 49,552",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "4,520",
+          "10,601",
+          "2,821",
+          "57,048",
+          "58,471",
+          "49,552"
+         ],
+         "used": [
+          3
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "57048"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "place": "Sheet “JPM segments”, cell B8",
+   "printed": "4,520",
+   "value": "4520000000",
+   "status": "right",
+   "correction": "4,520",
+   "reason": null,
+   "look_at": null,
+   "sentence": "4,520",
+   "model_says": "Corporate net income of $4,520 million in 2025 matches the managed-basis table.",
+   "sum": "4,520 = 4,520",
+   "used": [
+    {
+     "amount": "4,520",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net income | 4,520 | 10,601 | 2,821 | 57,048 | 58,471 | 49,552",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "4,520",
+          "10,601",
+          "2,821",
+          "57,048",
+          "58,471",
+          "49,552"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "4520"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "place": "Sheet “JPM segments”, cell C8",
+   "printed": "(57.4)",
+   "value": "-57.4",
+   "status": "right",
+   "correction": "57.36%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "(57.4)",
+   "model_says": "4,520 against 10,601 is a fall of 57.37%, which rounds to the 57.4% drafted in brackets.",
+   "sum": "(4,520/10,601-1)*100 = -57.363",
+   "used": [
+    {
+     "amount": "4,520",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    },
+    {
+     "amount": "10,601",
+     "row": "Net income",
+     "when": "2024",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net income | 4,520 | 10,601 | 2,821 | 57,048 | 58,471 | 49,552",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "4,520",
+          "10,601",
+          "2,821",
+          "57,048",
+          "58,471",
+          "49,552"
+         ],
+         "used": [
+          0,
+          1
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "4520"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "place": "Sheet “JPM segments”, cell D8",
+   "printed": "7.9",
+   "value": "7.9",
+   "status": "right",
+   "correction": "7.92%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "7.9",
+   "model_says": "4,520 of the firm's 57,048 is 7.92%, which rounds to the drafted 7.9%.",
+   "sum": "4,520/57,048*100 = 7.923",
+   "used": [
+    {
+     "amount": "4,520",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    },
+    {
+     "amount": "57,048",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net income | 4,520 | 10,601 | 2,821 | 57,048 | 58,471 | 49,552",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "4,520",
+          "10,601",
+          "2,821",
+          "57,048",
+          "58,471",
+          "49,552"
+         ],
+         "used": [
+          0,
+          3
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "4520"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "place": "Sheet “JPM segments”, cell B9",
+   "printed": "57,048",
+   "value": "57048000000",
+   "status": "right",
+   "correction": "57,048",
+   "reason": null,
+   "look_at": null,
+   "sentence": "57,048",
+   "model_says": "Firm net income of $57,048 million in 2025 matches the managed-basis table and the GAAP reconciliation.",
+   "sum": "57,048 = 57,048",
+   "used": [
+    {
+     "amount": "57,048",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net income | 4,520 | 10,601 | 2,821 | 57,048 | 58,471 | 49,552",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "4,520",
+          "10,601",
+          "2,821",
+          "57,048",
+          "58,471",
+          "49,552"
+         ],
+         "used": [
+          3
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "57048"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "place": "Sheet “JPM segments”, cell C9",
+   "printed": "(2.4)",
+   "value": "-2.4",
+   "status": "right",
+   "correction": "2.43%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "(2.4)",
+   "model_says": "57,048 against 58,471 is a fall of 2.43%, which rounds to the 2.4% drafted in brackets.",
+   "sum": "(57,048/58,471-1)*100 = -2.434",
+   "used": [
+    {
+     "amount": "57,048",
+     "row": "Net income",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    },
+    {
+     "amount": "58,471",
+     "row": "Net income",
+     "when": "2024",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Net income | 4,520 | 10,601 | 2,821 | 57,048 | 58,471 | 49,552",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Net income",
+         "cells": [
+          "4,520",
+          "10,601",
+          "2,821",
+          "57,048",
+          "58,471",
+          "49,552"
+         ],
+         "used": [
+          3,
+          4
+         ]
+        }
+       ],
+       "corner": "(in millions, except ratios)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023",
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "57048"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "place": "Sheet “Growth”, cell B5",
+   "printed": "96,169",
+   "value": "96169000000",
+   "status": "right",
+   "correction": "96,169",
+   "reason": null,
+   "look_at": null,
+   "sentence": "96,169",
+   "model_says": "Apple Services net sales of $96,169 million in fiscal 2024 match the consolidated statement of operations.",
+   "sum": "96,169 = 96,169",
+   "used": [
+    {
+     "amount": "96,169",
+     "row": "Services",
+     "when": "September 28, 2024",
+     "report": "Apple 10-K for the year to 2026-09-26",
+     "section": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Services | 123,301 | 109,158 | 96,169",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Services",
+         "cells": [
+          "123,301",
+          "109,158",
+          "96,169"
+         ],
+         "used": [
+          2
+         ]
+        }
+       ],
+       "corner": "",
+       "heads": [
+        "September 26, 2026",
+        "September 27, 2025",
+        "September 28, 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "96169"
+     ],
+     "section": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+     "filing": "Apple 10-K for the year to 2026-09-26",
+     "accession": "0000320193-26-000026",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "place": "Sheet “Growth”, cell C5",
+   "printed": "123,301",
+   "value": "123301000000",
+   "status": "right",
+   "correction": "123,301",
+   "reason": null,
+   "look_at": null,
+   "sentence": "123,301",
+   "model_says": "Apple Services net sales of $123,301 million in fiscal 2026 match the consolidated statement of operations.",
+   "sum": "123,301 = 123,301",
+   "used": [
+    {
+     "amount": "123,301",
+     "row": "Services",
+     "when": "September 26, 2026",
+     "report": "Apple 10-K for the year to 2026-09-26",
+     "section": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Services | 123,301 | 109,158 | 96,169",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Services",
+         "cells": [
+          "123,301",
+          "109,158",
+          "96,169"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "",
+       "heads": [
+        "September 26, 2026",
+        "September 27, 2025",
+        "September 28, 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "123301"
+     ],
+     "section": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+     "filing": "Apple 10-K for the year to 2026-09-26",
+     "accession": "0000320193-26-000026",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "place": "Sheet “Growth”, cell D5",
+   "printed": "13.2",
+   "value": "13.2",
+   "status": "right",
+   "correction": "13.23%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "13.2",
+   "model_says": "Growth from 96,169 to 123,301 over two years is a total factor of 1.2821, which is 13.2% a year.",
+   "sum": "123,301/96,169, per year over 2 years = 13.231",
+   "used": [
+    {
+     "amount": "123,301",
+     "row": "Services",
+     "when": "September 26, 2026",
+     "report": "Apple 10-K for the year to 2026-09-26",
+     "section": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    },
+    {
+     "amount": "96,169",
+     "row": "Services",
+     "when": "September 28, 2024",
+     "report": "Apple 10-K for the year to 2026-09-26",
+     "section": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Services | 123,301 | 109,158 | 96,169",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Services",
+         "cells": [
+          "123,301",
+          "109,158",
+          "96,169"
+         ],
+         "used": [
+          0,
+          2
+         ]
+        }
+       ],
+       "corner": "",
+       "heads": [
+        "September 26, 2026",
+        "September 27, 2025",
+        "September 28, 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "123301"
+     ],
+     "section": "CONSOLIDATED STATEMENTS OF OPERATIONS",
+     "filing": "Apple 10-K for the year to 2026-09-26",
+     "accession": "0000320193-26-000026",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "place": "Sheet “Growth”, cell B6",
+   "printed": "16,372",
+   "value": "16372000000",
+   "status": "right",
+   "correction": "16,372",
+   "reason": null,
+   "look_at": null,
+   "sentence": "16,372",
+   "model_says": "LinkedIn revenue of $16,372 million in fiscal 2024 matches the revenue by product table.",
+   "sum": "16,372 = 16,372",
+   "used": [
+    {
+     "amount": "16,372",
+     "row": "LinkedIn",
+     "when": "2024",
+     "report": "Microsoft 10-K for the year to 2026-06-30",
+     "section": "NOTE 18 — SEGMENT INFORMATION AND GEOGRAPHIC DATA",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "LinkedIn | 19,817 | 17,812 | 16,372",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "LinkedIn",
+         "cells": [
+          "19,817",
+          "17,812",
+          "16,372"
+         ],
+         "used": [
+          2
+         ]
+        }
+       ],
+       "corner": "Year Ended June 30,",
+       "heads": [
+        "2026",
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "16372"
+     ],
+     "section": "NOTE 18 — SEGMENT INFORMATION AND GEOGRAPHIC DATA",
+     "filing": "Microsoft 10-K for the year to 2026-06-30",
+     "accession": "0001193125-26-323660",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "place": "Sheet “Growth”, cell C6",
+   "printed": "19,817",
+   "value": "19817000000",
+   "status": "right",
+   "correction": "19,817",
+   "reason": null,
+   "look_at": null,
+   "sentence": "19,817",
+   "model_says": "LinkedIn revenue of $19,817 million in fiscal 2026 matches the revenue by product table.",
+   "sum": "19,817 = 19,817",
+   "used": [
+    {
+     "amount": "19,817",
+     "row": "LinkedIn",
+     "when": "2026",
+     "report": "Microsoft 10-K for the year to 2026-06-30",
+     "section": "NOTE 18 — SEGMENT INFORMATION AND GEOGRAPHIC DATA",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "LinkedIn | 19,817 | 17,812 | 16,372",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "LinkedIn",
+         "cells": [
+          "19,817",
+          "17,812",
+          "16,372"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "Year Ended June 30,",
+       "heads": [
+        "2026",
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "19817"
+     ],
+     "section": "NOTE 18 — SEGMENT INFORMATION AND GEOGRAPHIC DATA",
+     "filing": "Microsoft 10-K for the year to 2026-06-30",
+     "accession": "0001193125-26-323660",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "place": "Sheet “Growth”, cell D6",
+   "printed": "10.0",
+   "value": "10.0",
+   "status": "right",
+   "correction": "10.02%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "10.0",
+   "model_says": "Growth from 16,372 to 19,817 over two years is a total factor of 1.2104, which is 10.0% a year.",
+   "sum": "19,817/16,372, per year over 2 years = 10.019",
+   "used": [
+    {
+     "amount": "19,817",
+     "row": "LinkedIn",
+     "when": "2026",
+     "report": "Microsoft 10-K for the year to 2026-06-30",
+     "section": "NOTE 18 — SEGMENT INFORMATION AND GEOGRAPHIC DATA",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    },
+    {
+     "amount": "16,372",
+     "row": "LinkedIn",
+     "when": "2024",
+     "report": "Microsoft 10-K for the year to 2026-06-30",
+     "section": "NOTE 18 — SEGMENT INFORMATION AND GEOGRAPHIC DATA",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "LinkedIn | 19,817 | 17,812 | 16,372",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "LinkedIn",
+         "cells": [
+          "19,817",
+          "17,812",
+          "16,372"
+         ],
+         "used": [
+          0,
+          2
+         ]
+        }
+       ],
+       "corner": "Year Ended June 30,",
+       "heads": [
+        "2026",
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "19817"
+     ],
+     "section": "NOTE 18 — SEGMENT INFORMATION AND GEOGRAPHIC DATA",
+     "filing": "Microsoft 10-K for the year to 2026-06-30",
+     "accession": "0001193125-26-323660",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "place": "Sheet “Growth”, cell B7",
+   "printed": "135,388",
+   "value": "135388000000",
+   "status": "wrong",
+   "correction": "121,640",
+   "reason": null,
+   "look_at": null,
+   "sentence": "135,388",
+   "model_says": "The draft used total RPO of 135,388 at end 2022, but the line asks for services RPO, which was 121,640 at that date.",
+   "sum": "121,640 = 121,640",
+   "used": [
+    {
+     "amount": "121,640",
+     "row": "Services",
+     "when": "December 31, 2022",
+     "report": "General Electric 10-K for the year to 2024-12-31",
+     "section": "Cover",
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Services | 149,127 | 137,756 | 121,640",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Services",
+         "cells": [
+          "149,127",
+          "137,756",
+          "121,640"
+         ],
+         "used": [
+          2
+         ]
+        }
+       ],
+       "corner": "RPO",
+       "heads": [
+        "December 31, 2024",
+        "December 31, 2023",
+        "December 31, 2022"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "121640"
+     ],
+     "section": "Cover",
+     "filing": "General Electric 10-K for the year to 2024-12-31",
+     "accession": "0000040545-25-000015",
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "place": "Sheet “Growth”, cell C7",
+   "printed": "149,127",
+   "value": "149127000000",
+   "status": "right",
+   "correction": "149,127",
+   "reason": null,
+   "look_at": null,
+   "sentence": "149,127",
+   "model_says": "Services RPO of $149,127 million at December 31, 2024 matches the RPO table.",
+   "sum": "149,127 = 149,127",
+   "used": [
+    {
+     "amount": "149,127",
+     "row": "Services",
+     "when": "December 31, 2024",
+     "report": "General Electric 10-K for the year to 2024-12-31",
+     "section": "Cover",
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Services | 149,127 | 137,756 | 121,640",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Services",
+         "cells": [
+          "149,127",
+          "137,756",
+          "121,640"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "RPO",
+       "heads": [
+        "December 31, 2024",
+        "December 31, 2023",
+        "December 31, 2022"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "149127"
+     ],
+     "section": "Cover",
+     "filing": "General Electric 10-K for the year to 2024-12-31",
+     "accession": "0000040545-25-000015",
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "place": "Sheet “Growth”, cell D7",
+   "printed": "5.0",
+   "value": "5.0",
+   "status": "wrong",
+   "correction": "10.7%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "5.0",
+   "model_says": "Services RPO grew from 121,640 to 149,127 over two years, a total factor of 1.2260 and 10.7% a year, not the 5.0% drafted.",
+   "sum": "149,127/121,640, per year over 2 years = 10.724",
+   "used": [
+    {
+     "amount": "149,127",
+     "row": "Services",
+     "when": "December 31, 2024",
+     "report": "General Electric 10-K for the year to 2024-12-31",
+     "section": "Cover",
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm"
+    },
+    {
+     "amount": "121,640",
+     "row": "Services",
+     "when": "December 31, 2022",
+     "report": "General Electric 10-K for the year to 2024-12-31",
+     "section": "Cover",
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Services | 149,127 | 137,756 | 121,640",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Services",
+         "cells": [
+          "149,127",
+          "137,756",
+          "121,640"
+         ],
+         "used": [
+          0,
+          2
+         ]
+        }
+       ],
+       "corner": "RPO",
+       "heads": [
+        "December 31, 2024",
+        "December 31, 2023",
+        "December 31, 2022"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "149127"
+     ],
+     "section": "Cover",
+     "filing": "General Electric 10-K for the year to 2024-12-31",
+     "accession": "0000040545-25-000015",
+     "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "place": "Sheet “Growth”, cell B8",
+   "printed": "3,322",
+   "value": "3322000000",
+   "status": "right",
+   "correction": "3,322",
+   "reason": null,
+   "look_at": null,
+   "sentence": "3,322",
+   "model_says": "The fiscal 2024 total capital expenditures in the segment note is $3,322 million, matching the draft.",
+   "sum": "3,322 = 3,322",
+   "used": [
+    {
+     "amount": "3,322",
+     "row": "Capital expenditures",
+     "when": "Total Company",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Capital expenditures | $280 | $337 | $524 | $1,076 | $979 | $126 | $3,322",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Capital expenditures",
+         "cells": [
+          "$280",
+          "$337",
+          "$524",
+          "$1,076",
+          "$979",
+          "$126",
+          "$3,322"
+         ],
+         "used": [
+          6
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2024",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "3322"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "place": "Sheet “Growth”, cell C8",
+   "printed": "4,409",
+   "value": "4409000000",
+   "status": "right",
+   "correction": "4,409",
+   "reason": null,
+   "look_at": null,
+   "sentence": "4,409",
+   "model_says": "The fiscal 2026 total capital expenditures in the segment note is $4,409 million, matching the draft.",
+   "sum": "4,409 = 4,409",
+   "used": [
+    {
+     "amount": "4,409",
+     "row": "Capital expenditures",
+     "when": "Total Company",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Capital expenditures | $415 | $540 | $592 | $1,250 | $1,520 | $93 | $4,409",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Capital expenditures",
+         "cells": [
+          "$415",
+          "$540",
+          "$592",
+          "$1,250",
+          "$1,520",
+          "$93",
+          "$4,409"
+         ],
+         "used": [
+          6
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "4409"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "place": "Sheet “Growth”, cell D8",
+   "printed": "9.9",
+   "value": "9.9",
+   "status": "wrong",
+   "correction": "15.2%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "9.9",
+   "model_says": "Growth from $3,322m in fiscal 2024 to $4,409m in fiscal 2026 is about 15.2% a year compounded over two years, not 9.9%.",
+   "sum": "4,409/3,322, per year over 2 years = 15.205",
+   "used": [
+    {
+     "amount": "4,409",
+     "row": "Capital expenditures",
+     "when": "Total Company",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "amount": "3,322",
+     "row": "Capital expenditures",
+     "when": "Total Company",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Capital expenditures | $415 | $540 | $592 | $1,250 | $1,520 | $93 | $4,409",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Capital expenditures",
+         "cells": [
+          "$415",
+          "$540",
+          "$592",
+          "$1,250",
+          "$1,520",
+          "$93",
+          "$4,409"
+         ],
+         "used": [
+          6
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "4409"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "quote": "Capital expenditures | $280 | $337 | $524 | $1,076 | $979 | $126 | $3,322",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Capital expenditures",
+         "cells": [
+          "$280",
+          "$337",
+          "$524",
+          "$1,076",
+          "$979",
+          "$126",
+          "$3,322"
+         ],
+         "used": [
+          6
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2024",
+       "heads": [
+        "Beauty",
+        "Grooming",
+        "Health Care",
+        "Fabric & Home Care",
+        "Baby, Feminine & Family Care",
+        "Corporate",
+        "Total Company"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "3322"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "place": "Sheet “Asked for”, cell C4",
+   "printed": "678",
+   "value": "678000000000",
+   "status": "right",
+   "correction": "678",
+   "reason": null,
+   "look_at": null,
+   "sentence": "678",
+   "model_says": "The fiscal 2026 10-K states commercial remaining performance obligation of $678 billion, which matches the draft's 678 in US$ billions.",
+   "sum": "678 = 678",
+   "used": [
+    {
+     "amount": "678",
+     "row": "Commercial remaining performance obligation increased 84% to $678 billion.",
+     "when": "see the line",
+     "report": "Microsoft 10-K for the year to 2026-06-30",
+     "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Commercial remaining performance obligation increased 84% to $678 billion.",
+     "tables": [],
+     "values": [
+      "678"
+     ],
+     "section": "ITEM 7. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS",
+     "filing": "Microsoft 10-K for the year to 2026-06-30",
+     "accession": "0001193125-26-323660",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "place": "Sheet “Asked for”, cell C5",
+   "printed": "3.1",
+   "value": "3100000000.0",
+   "status": "needs a person",
+   "correction": null,
+   "reason": "The filings here don't settle it.",
+   "look_at": null,
+   "sentence": "3.1",
+   "model_says": "The figure is a desk estimate, and the Microsoft 10-K does not disclose GitHub revenue.",
+   "sum": null,
+   "used": [],
+   "sources": []
+  },
+  {
+   "id": 56,
+   "place": "Sheet “Asked for”, cell C6",
+   "printed": "35",
+   "value": "35",
+   "status": "needs a person",
+   "correction": null,
+   "reason": "The filings here don't settle it.",
+   "look_at": null,
+   "sentence": "35",
+   "model_says": "Amazon is not among the filings, and the source is a company publication, so the operating margin cannot be checked here.",
+   "sum": null,
+   "used": [],
+   "sources": []
+  },
+  {
+   "id": 57,
+   "place": "Sheet “Asked for”, cell C7",
+   "printed": "74.6",
+   "value": "74600000.0",
+   "status": "wrong",
+   "correction": "61.7",
+   "reason": null,
+   "look_at": null,
+   "sentence": "74.6",
+   "model_says": "The draft took 74.6 from the active digital customers line (74,646 thousand); the active mobile customers line gives 61,736 thousand, which is 61.7 million at December 31, 2025.",
+   "sum": "61,736/1000 = 61.736",
+   "used": [
+    {
+     "amount": "61,736",
+     "row": "Active mobile customers (in thousands)(b)",
+     "when": "2025",
+     "report": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP financial measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Active mobile customers (in thousands)(b) | 61,736 | 57,821 | 53,828",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Active mobile customers (in thousands)(b)",
+         "cells": [
+          "61,736",
+          "57,821",
+          "53,828"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(in billions, except ratios and where otherwise noted)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "61736"
+     ],
+     "section": "Non-GAAP financial measures",
+     "filing": "JPMorgan Chase 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-008131",
+     "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "place": "Sheet “Asked for”, cell C8",
+   "printed": "69,700",
+   "value": "69700",
+   "status": "wrong",
+   "correction": "65,900",
+   "reason": null,
+   "look_at": null,
+   "sentence": "69,700",
+   "model_says": "The draft used the December 31, 2024 figure of 69,700; the 10-K gives approximately 65,900 employees at December 31, 2025.",
+   "sum": "65,900 = 65,900",
+   "used": [
+    {
+     "amount": "65,900",
+     "row": "We believe people are our most important asset, and we strive to attract and retain high-p",
+     "when": "see the line",
+     "report": "Coca-Cola 10-K for the year to 2025-12-31",
+     "section": "ITEM 1. BUSINESS",
+     "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "We believe people are our most important asset, and we strive to attract and retain high-performing talent. As of December 31, 2025 and 2024, our Company had approximately 65,900 and 69,700 employees, respectively, of which approximately 8,900 were located in the United States. The decrease in the total number of employees was primarily due to 2025 divestiture activity. Our Company, through its divisions and subsidiaries, is a party to numerous collective bargaining agreements. As of December 31, 2025, approximately 400 employees in North America were covered by collective bargaining agreements. These",
+     "tables": [],
+     "values": [
+      "65900"
+     ],
+     "section": "ITEM 1. BUSINESS",
+     "filing": "Coca-Cola 10-K for the year to 2025-12-31",
+     "accession": "0001628280-26-010047",
+     "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "place": "Sheet “Asked for”, cell C9",
+   "printed": "145",
+   "value": "145",
+   "status": "right",
+   "correction": "145",
+   "reason": null,
+   "look_at": null,
+   "sentence": "145",
+   "model_says": "The stores table, with the January 31, 2026 column first, gives 145 Sierra stores, which matches the draft.",
+   "sum": "145 = 145",
+   "used": [
+    {
+     "amount": "145",
+     "row": "Sierra",
+     "when": "January 31, 2026",
+     "report": "TJX 10-K for the year to 2026-01-31",
+     "section": "Segment Information",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Sierra | 145 | 117",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Sierra",
+         "cells": [
+          "145",
+          "117"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "U.S. dollars in millions",
+       "heads": [
+        "January 31, 2026",
+        "February 1, 2025"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "145"
+     ],
+     "section": "Segment Information",
+     "filing": "TJX 10-K for the year to 2026-01-31",
+     "accession": "0000109198-26-000008",
+     "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "place": "Sheet “Asked for”, cell C10",
+   "printed": "4",
+   "value": "4",
+   "status": "needs a person",
+   "correction": null,
+   "reason": "The filings here don't settle it.",
+   "look_at": null,
+   "sentence": "4",
+   "model_says": "The third quarter of fiscal 2027 is a period the fiscal 2026 10-K does not cover, and the source is a press release that is not in the filings.",
+   "sum": null,
+   "used": [],
+   "sources": []
+  },
+  {
+   "id": 61,
+   "place": "Sheet “Asked for”, cell C11",
+   "printed": "620",
+   "value": "620000000",
+   "status": "needs a person",
+   "correction": null,
+   "reason": "The filings here don't settle it.",
+   "look_at": null,
+   "sentence": "620",
+   "model_says": "The figure is a desk estimate; the 10-K says only that Marmaxx e-commerce, with sierra.com, was approximately 2% of Marmaxx net sales, which cannot settle $620 million.",
+   "sum": null,
+   "used": [],
+   "sources": []
+  },
+  {
+   "id": 62,
+   "place": "Sheet “Asked for”, cell C12",
+   "printed": "4.6",
+   "value": "4.6",
+   "status": "needs a person",
+   "correction": null,
+   "reason": "The filings here don't settle it.",
+   "look_at": null,
+   "sentence": "4.6",
+   "model_says": "Walmart is not among the filings, and the source is a company publication.",
+   "sum": null,
+   "used": [],
+   "sources": []
+  },
+  {
+   "id": 63,
+   "place": "Sheet “Asked for”, cell C13",
+   "printed": "6.9",
+   "value": "6900000000.0",
+   "status": "needs a person",
+   "correction": null,
+   "reason": "The filings here don't settle it.",
+   "look_at": null,
+   "sentence": "6.9",
+   "model_says": "The figure is a desk estimate, and the filings do not give Pampers net sales.",
+   "sum": null,
+   "used": [],
+   "sources": []
+  },
+  {
+   "id": 64,
+   "place": "Sheet “Asked for”, cell C14",
+   "printed": "54.9",
+   "value": "54900000000.0",
+   "status": "right",
+   "correction": "54.9",
+   "reason": null,
+   "look_at": null,
+   "sentence": "54.9",
+   "model_says": "The shipment table gives 54,933 million sticks of Marlboro in 2025, which is 54.9 billion to the precision the draft uses.",
+   "sum": "54,933/1000 = 54.933",
+   "used": [
+    {
+     "amount": "54,933",
+     "row": "Marlboro",
+     "when": "2025",
+     "report": "Altria 10-K for the year to 2025-12-31",
+     "section": "Non-GAAP Financial Measures",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Marlboro | 54,933 | 62,584",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Marlboro",
+         "cells": [
+          "54,933",
+          "62,584"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(sticks in millions)",
+       "heads": [
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "54933"
+     ],
+     "section": "Non-GAAP Financial Measures",
+     "filing": "Altria 10-K for the year to 2025-12-31",
+     "accession": "0000764180-26-000017",
+     "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "place": "Sheet “Asked for”, cell C15",
+   "printed": "8",
+   "value": "8",
+   "status": "needs a person",
+   "correction": null,
+   "reason": "The filings here don't settle it.",
+   "look_at": null,
+   "sentence": "8",
+   "model_says": "Rolls-Royce is not among the filings, and the source is a company publication.",
+   "sum": null,
+   "used": [],
+   "sources": []
+  },
+  {
+   "id": 66,
+   "place": "Sheet “Asked for”, cell C16",
+   "printed": "36",
+   "value": "36",
+   "status": "wrong",
+   "correction": "49",
+   "reason": null,
+   "look_at": null,
+   "sentence": "36",
+   "model_says": "The draft divides by adjusted EPS of $8.06 (2.92/8.06 is about 36%), but the line asks for GAAP diluted EPS of $6.00, which gives 48.7%.",
+   "sum": "2.92/6.00*100 = 48.667",
+   "used": [
+    {
+     "amount": "2.92",
+     "row": "Dividends declared ($2.92 per share, Note 8)",
+     "when": "see the line",
+     "report": "3M 10-K for the year to 2025-12-31",
+     "section": "Consolidated Statement of Changes in Equity",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    },
+    {
+     "amount": "6.00",
+     "row": "Earnings (loss) per share — diluted",
+     "when": "2025",
+     "report": "3M 10-K for the year to 2025-12-31",
+     "section": "Consolidated Statement of Income (Loss)",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Dividends declared ($2.92 per share, Note 8) | (1,562) | (1,562)",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Dividends declared ($2.92 per share, Note 8)",
+         "cells": [
+          "(1,562)",
+          "(1,562)"
+         ],
+         "used": []
+        }
+       ],
+       "corner": "",
+       "heads": null,
+       "problem": "The column headings of this table couldn't be read reliably, so the years aren't shown."
+      }
+     ],
+     "values": [
+      "2.92"
+     ],
+     "section": "Consolidated Statement of Changes in Equity",
+     "filing": "3M 10-K for the year to 2025-12-31",
+     "accession": "0000066740-26-000014",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    },
+    {
+     "quote": "Earnings (loss) per share — diluted | $6.00 | $7.55 | $(12.63)",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Earnings (loss) per share — diluted",
+         "cells": [
+          "$6.00",
+          "$7.55",
+          "$(12.63)"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(Millions, except per share amounts)",
+       "heads": [
+        "2025",
+        "2024",
+        "2023"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "6.00"
+     ],
+     "section": "Consolidated Statement of Income (Loss)",
+     "filing": "3M 10-K for the year to 2025-12-31",
+     "accession": "0000066740-26-000014",
+     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "place": "Sheet “Asked for”, cell C17",
+   "printed": "22.5",
+   "value": "22500000000.0",
+   "status": "right",
+   "correction": "22.5",
+   "reason": null,
+   "look_at": null,
+   "sentence": "22.5",
+   "model_says": "The 10-K states gross unrecognized tax benefits of $22.5 billion as of September 26, 2026, matching the draft.",
+   "sum": "22.5 = 22.5",
+   "used": [
+    {
+     "amount": "22.5",
+     "row": "As of September 26, 2026, the total amount of gross unrecognized tax benefits was $22.5 bi",
+     "when": "see the line",
+     "report": "Apple 10-K for the year to 2026-09-26",
+     "section": "Note 8 – Income Taxes",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "As of September 26, 2026, the total amount of gross unrecognized tax benefits was $22.5 billion, of which $10.6 billion, if recognized, would impact the Company’s effective tax rate. As of September 27, 2025, the total amount of gross unrecognized tax benefits was $23.2 billion, of which $10.6 billion, if recognized, would have impacted the Company’s effective tax rate.",
+     "tables": [],
+     "values": [
+      "22.5"
+     ],
+     "section": "Note 8 – Income Taxes",
+     "filing": "Apple 10-K for the year to 2026-09-26",
+     "accession": "0000320193-26-000026",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    }
+   ]
+  }
+ ],
+ "no_figures": [
+  {
+   "place": "Sheet “Notes”, cell A3",
+   "printed": "Form 10-K",
+   "reason": "a reference"
+  },
+  {
+   "place": "Sheet “Leverage”, cell A5",
+   "printed": "3M",
+   "reason": "part of a name"
+  },
+  {
+   "place": "Sheet “Leverage”, cell B5",
+   "printed": "December 2025",
+   "reason": "part of a date"
+  },
+  {
+   "place": "Sheet “Leverage”, cell B6",
+   "printed": "January 2026",
+   "reason": "part of a date"
+  },
+  {
+   "place": "Sheet “Leverage”, cell B7",
+   "printed": "December 2025",
+   "reason": "part of a date"
+  },
+  {
+   "place": "Sheet “P&G segments”, cell A1",
+   "printed": "2026",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “JPM segments”, cell A1",
+   "printed": "2025",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “JPM segments”, cell C4",
+   "printed": "2024",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Growth”, cell A5",
+   "printed": "2024",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Growth”, cell A5",
+   "printed": "2026",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Growth”, cell A6",
+   "printed": "2024",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Growth”, cell A6",
+   "printed": "2026",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Growth”, cell A7",
+   "printed": "2022",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Growth”, cell A7",
+   "printed": "2024",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Growth”, cell A8",
+   "printed": "2024",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Growth”, cell A8",
+   "printed": "2026",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Asked for”, cell A4",
+   "printed": "June 30, 2026",
+   "reason": "part of a date"
+  },
+  {
+   "place": "Sheet “Asked for”, cell D4",
+   "printed": "Form 10-K",
+   "reason": "a reference"
+  },
+  {
+   "place": "Sheet “Asked for”, cell A5",
+   "printed": "2026",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Asked for”, cell A7",
+   "printed": "December 31, 2025",
+   "reason": "part of a date"
+  },
+  {
+   "place": "Sheet “Asked for”, cell D7",
+   "printed": "Form 10-K",
+   "reason": "a reference"
+  },
+  {
+   "place": "Sheet “Asked for”, cell A8",
+   "printed": "December 31, 2025",
+   "reason": "part of a date"
+  },
+  {
+   "place": "Sheet “Asked for”, cell D8",
+   "printed": "Form 10-K",
+   "reason": "a reference"
+  },
+  {
+   "place": "Sheet “Asked for”, cell A9",
+   "printed": "January 31, 2026",
+   "reason": "part of a date"
+  },
+  {
+   "place": "Sheet “Asked for”, cell D9",
+   "printed": "Form 10-K",
+   "reason": "a reference"
+  },
+  {
+   "place": "Sheet “Asked for”, cell A10",
+   "printed": "2027",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Asked for”, cell A11",
+   "printed": "2026",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Asked for”, cell A13",
+   "printed": "2026",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Asked for”, cell A14",
+   "printed": "2025",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Asked for”, cell D14",
+   "printed": "Form 10-K",
+   "reason": "a reference"
+  },
+  {
+   "place": "Sheet “Asked for”, cell A15",
+   "printed": "2025",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Asked for”, cell A16",
+   "printed": "3M",
+   "reason": "part of a name"
+  },
+  {
+   "place": "Sheet “Asked for”, cell A16",
+   "printed": "2025",
+   "reason": "a year"
+  },
+  {
+   "place": "Sheet “Asked for”, cell D16",
+   "printed": "Form 10-K",
+   "reason": "a reference"
+  },
+  {
+   "place": "Sheet “Asked for”, cell A17",
+   "printed": "September 26, 2026",
+   "reason": "part of a date"
+  },
+  {
+   "place": "Sheet “Asked for”, cell D17",
+   "printed": "Form 10-K",
+   "reason": "a reference"
+  }
+ ]
+}

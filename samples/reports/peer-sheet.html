@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-C8Wumwd7cif8UUgr0LWpEVkC9t0PG0nW2QoRA5EsvU8='; form-action 'none'; base-uri 'none'">
+<title>peer-sheet.xlsx: Don&#x27;t send it yet: 3 of 9 figures are wrong, 3 need a person.</title>
+<style>
+:root {
+  --paper: #f6f6f3; --sheet: #fdfdfb; --ink: #1d2833; --soft: #51606d; --rule: #d3d8da; --strong: #1d2833;
+  --tie: #1f4fc4; --tie-wash: #dfe7fa; --quote: #eceff0;
+  --bad: #a32a1c; --good: #17663f; --ask: #7a4d00;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: Charter, "Bitstream Charter", "Iowan Old Style", Cambria, Georgia, serif;
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    --paper: #151c23; --sheet: #1b242d; --ink: #e9ecec; --soft: #a5b1ba; --rule: #36434f; --strong: #c9d1d6;
+    --tie: #9db8ff; --tie-wash: #2a3c66; --quote: #26323d;
+    --bad: #ff9d8c; --good: #7fd3a4; --ask: #edbd62;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; overflow-x: clip; background: var(--paper); color: var(--ink); font: 15px/1.45 var(--sans); }
+h1, h2, h3, p, ul, ol, dl, dd, fieldset, legend { margin: 0; padding: 0; } ul, ol { list-style: none; } fieldset { border: 0; min-width: 0; }
+a { color: inherit; text-decoration-color: var(--tie); text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--tie); outline-offset: 2px; border-radius: 2px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+.quiet { color: var(--soft); } .shape { width: 1em; height: 1em; flex: none; }
+.wrong { color: var(--bad); } .person { color: var(--ask); } .right { color: var(--good); } .open { color: var(--soft); }
+.sample { background: var(--ink); color: var(--paper); font-weight: 600; } .sample .wrap { padding-top: 7px; padding-bottom: 8px; }
+
+.top { display: flex; flex-wrap: wrap; gap: 2px 24px; align-items: baseline; padding-top: 16px; padding-bottom: 12px; font-size: 14px; }
+.top b { font-size: 17px; } .top .file { overflow-wrap: anywhere; } .top .when { margin-left: auto; }
+.answer { border-top: 2px solid var(--strong); padding: 14px 0 0; }
+.purpose { color: var(--soft); font-size: 14px; margin-bottom: 18px; }
+h1 { font-size: 38px; line-height: 1.14; letter-spacing: -.02em; font-weight: 650; max-width: 25em; text-wrap: balance; }
+.answer .lead { margin-top: 10px; font-size: 17px; max-width: 46em; }
+.sum { display: grid; grid-template-columns: repeat(var(--cells), auto) 1fr; margin-top: 22px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.sum > div { padding: 10px 26px 12px 0; } .sum > div + div { padding-left: 26px; border-left: 1px solid var(--rule); }
+.sum.many > .tools { grid-column: 1 / -1; border-top: 1px solid var(--rule); padding-left: 0; justify-content: flex-start; }
+.sum dt { white-space: nowrap; display: flex; align-items: center; gap: 7px; font-size: 14px; color: var(--ink); }
+.sum dd { font-size: 30px; line-height: 1.1; font-weight: 600; font-variant-numeric: tabular-nums; }
+.sum dd i { font-style: normal; font-weight: 400; color: var(--soft); font-size: 22px; margin-right: 8px; }
+.tools { display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
+.sum > .tools { border: 0; padding-right: 0; }
+button { font: 600 14px/1.2 var(--sans); color: var(--ink); background: none; border: 1px solid var(--soft); border-radius: 3px; padding: 9px 13px; cursor: pointer; }
+button.main { background: var(--tie); border-color: var(--tie); color: var(--paper); }
+
+section.part { margin-top: 40px; }
+.part > h2 { display: flex; align-items: center; gap: 10px; font-size: 22px; line-height: 1.25; letter-spacing: -.01em; font-weight: 650; border-bottom: 2px solid var(--strong); padding-bottom: 8px; }
+.part > .note { margin-top: 8px; max-width: 72ch; color: var(--soft); }
+.item { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 580px); gap: 0 44px; padding: 18px 0 20px; border-bottom: 1px solid var(--rule); scroll-margin-top: 8px; } .item > .proof { grid-column: 2; grid-row: 1 / span 2; } .item > .sign { grid-column: 1; } .item { grid-template-rows: auto 1fr; } .item.bare > .sign { grid-column: 2; align-self: end; margin-top: 0; }
+.item h3 { font-size: 14px; font-weight: 400; color: var(--soft); } .item h3 b { color: var(--ink); font-weight: 650; }
+.said { font: 19px/1.5 var(--serif); margin-top: 6px; max-width: 44em; overflow-wrap: anywhere; white-space: pre-line; }
+.said .cell { display: block; margin-bottom: 3px; font: 14px/1.4 var(--sans); color: var(--soft); }
+.fig { font-weight: 700; white-space: nowrap; } .fig.long { white-space: normal; }
+del.fig { color: var(--bad); text-decoration: line-through; text-decoration-thickness: 2px; }
+ins { color: var(--tie); font-weight: 700; text-decoration: none; background: var(--tie-wash); padding: 1px 6px 2px; margin-left: 5px; border-radius: 2px; white-space: nowrap; }
+.asked { border-bottom: 2px solid var(--ask); } .gives { white-space: nowrap; margin-left: 5px; padding: 1px 6px 2px; border: 1px dashed var(--ask); border-radius: 2px; }
+.look { margin-top: 8px; max-width: 62ch; padding-left: 12px; border-left: 3px solid var(--ask); } .read { color: var(--ask); }
+.why { margin-top: 10px; font-weight: 600; max-width: 62ch; } .words { margin-top: 4px; max-width: 68ch; }
+.proof { background: var(--sheet); border: 1px solid var(--rule); padding: 10px 16px 12px; align-self: start; }
+.proof .label { font-size: 13px; color: var(--soft); } .proof .label + * { margin-top: 3px; }
+.line { font: 15px/1.45 var(--serif); background: var(--quote); padding: 5px 10px; margin-top: 6px; overflow-wrap: anywhere; }
+.line .num { color: var(--tie); font-weight: 700; border-bottom: 1.5px solid var(--tie); }
+.quoted { margin-top: 6px; overflow-x: auto; background: var(--quote); }
+.quoted table { font: 15px/1.35 var(--serif); font-variant-numeric: tabular-nums lining-nums; }
+.quoted th, .quoted td { padding: 5px 10px; border: 0; text-align: right; vertical-align: bottom; } .quoted tr > :last-child { padding-right: 10px; }
+.quoted tr > :first-child { text-align: left; } .quoted tbody th { font-size: 15px; color: var(--ink); } .quoted td { white-space: nowrap; }
+.quoted tr > :first-child { position: sticky; left: 0; background: var(--quote); }
+.quoted thead th { font: 13px/1.3 var(--sans); border-bottom: 1px solid var(--rule); }
+.quoted .used { background: var(--tie-wash); color: var(--tie); font-weight: 700; }
+.unread { font-size: 13px; color: var(--ask); margin-top: 4px; }
+.from { font-size: 13px; margin-top: 5px; } .working { font-variant-numeric: tabular-nums; margin-top: 12px; }
+.working b { font-weight: 600; } .look b { font-weight: 650; }
+.uses th, .uses td { padding: 3px 14px 4px 0; border: 0; } .uses td { border-top: 1px solid var(--rule); } .uses td.n { color: var(--tie); font-size: 17px; } .uses td:nth-child(2) { min-width: 8em; } .uses .where td { border: 0; padding-top: 0; } .where .from { margin: 0; }
+.uses + .from { margin-top: 2px; } .uses ~ .label { margin-top: 12px; }
+
+.sign { display: flex; flex-wrap: wrap; align-items: center; align-self: start; gap: 4px 20px; margin-top: 14px; font-size: 14px; }
+.sign legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.sign .pick { display: flex; gap: 7px; align-items: center; padding: 5px 0; cursor: pointer; } .sign .pick:has(:checked) { font-weight: 650; color: var(--tie); }
+.sign input[type=radio] { width: 17px; height: 17px; margin: 0; accent-color: var(--tie); flex: none; }
+details.note summary { cursor: pointer; color: var(--soft); padding: 5px 0; text-decoration: underline; text-underline-offset: 3px; list-style: none; } .note summary::before { content: "+ "; } .note[open] summary::before { content: ""; }
+.sign .note[open] { flex: 1 1 240px; display: flex; gap: 10px; align-items: center; } .note[open] summary { text-decoration: none; } .note::details-content { flex: 1; }
+details.note input { font: inherit; color: inherit; background: transparent; border: 0; border-bottom: 1px solid var(--soft); padding: 4px 2px; width: 100%; border-radius: 0; }
+.bar { position: sticky; bottom: 0; z-index: 1; margin: 32px -100vw 0; padding: 0 100vw; background: var(--sheet); border-top: 1px solid var(--soft); }
+.bar .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 8px 0; } .count { font-variant-numeric: tabular-nums; }
+
+table { width: 100%; border-collapse: collapse; } th { text-align: left; font-weight: 400; color: var(--soft); font-size: 13px; }
+th, td { padding: 8px 20px 8px 0; border-bottom: 1px solid var(--rule); vertical-align: top; } tr > :last-child { padding-right: 0; }
+td.n { white-space: nowrap; font-weight: 650; font-variant-numeric: tabular-nums; } td small { display: block; font-size: 13px; color: var(--soft); }
+td .in { overflow-wrap: anywhere; }
+.unchecked .item { padding: 12px 0 12px; } .unchecked .said { font-size: 16px; margin-top: 3px; } .unchecked .why { margin-top: 5px; } .unchecked .sign { margin-top: 6px; }
+.others { margin-top: 8px; columns: 2; column-gap: 44px; font-size: 14px; } .others li { break-inside: avoid; padding: 3px 0; } .others b { font-weight: 600; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 44px; margin-top: 12px; } .two h3 { font-size: 15px; } .two li { padding: 4px 0 4px 16px; position: relative; } .two li::before { content: "–"; position: absolute; left: 0; color: var(--soft); }
+.release { display: grid; grid-template-columns: 2fr 1fr 1fr 2fr; gap: 24px; margin-top: 16px; } .release label { font-size: 13px; color: var(--soft); } .release input { display: block; width: 100%; font: 16px/1.4 var(--sans); color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; padding: 6px 2px; }
+.basis { margin-top: 12px; font-size: 14px; max-width: 90ch; } .basis li { padding: 2px 0; } .basis code { font: 12px/1.4 ui-monospace, Menlo, monospace; overflow-wrap: anywhere; }
+footer { margin: 40px auto 0; font-size: 13px; color: var(--soft); } footer p { border-top: 1px solid var(--rule); padding: 14px 0 28px; }
+
+@media screen and (max-width: 1000px) {
+  .item { display: block; } .proof { margin-top: 14px; }
+  .sum { grid-template-columns: repeat(var(--cells), auto); margin-top: 10pt; } .sum dt { white-space: nowrap; font-size: 9pt; } .sum > .tools { grid-column: 1 / -1; border-top: 1px solid var(--rule); padding-left: 0; justify-content: flex-start; }
+}
+@media screen and (max-width: 700px) {
+  .wrap { padding-left: 16px; padding-right: 16px; } h1 { font-size: 27px; } .answer { padding-top: 18px; } .answer .lead { font-size: 16px; } .top .when { margin-left: 0; }
+  .sum { grid-template-columns: 1fr; margin-top: 16px; } .sum > div, .sum > div + div { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: 10px; padding: 6px 0; border-left: 0; border-bottom: 1px solid var(--rule); }
+  .sum dd { font-size: 20px; min-width: 2.6em; text-align: right; } .sum dd i { font-size: 17px; margin-right: 6px; } .sum > .tools { flex-direction: row; justify-content: flex-start; padding: 12px 0; border-bottom: 0; border-top: 0; flex-wrap: wrap; }
+  .said { font-size: 17px; } .proof { padding: 10px 12px 12px; } .quoted table, .quoted tbody th { font-size: 14px; } .quoted th, .quoted td { padding: 5px 7px; } .sign { gap: 2px 18px; } .sign .pick, .note summary { padding: 9px 0; }
+  .uses th, .uses td { padding-right: 10px; } .others { columns: 1; } .two { grid-template-columns: 1fr; gap: 14px; } .release { grid-template-columns: 1fr; gap: 14px; }
+  .rights thead { display: none; } .rights tr { display: grid; grid-template-columns: auto 1fr; gap: 0 12px; padding: 9px 0; border-bottom: 1px solid var(--rule); } .rights td { border: 0; padding: 0; } .rights td:not(.n) { grid-column: 1 / -1; }
+  .rights td.given::before { content: "Filing: "; font-weight: 400; color: var(--soft); } .rights td.given { text-align: left; }
+}
+@media print {
+  @page { size: letter; margin: 14mm 14mm 15mm; }
+  :root { --paper: #fff; --sheet: #fff; }
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  body { font-size: 9pt; zoom: .9; } .wrap { max-width: none; padding: 0; } .tools { display: none !important; }
+  .answer { padding-top: 10pt; } h1 { font-size: 19pt; } .answer .lead { font-size: 11pt; } .part > h2 { font-size: 14pt; break-after: avoid; } .part > .note { break-after: avoid; break-inside: avoid; max-width: none; font-size: 9pt; } section.part { margin-top: 15pt; }
+  .said { font-size: 10.5pt; } .item { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 0 14pt; break-inside: avoid; padding: 7pt 0 8pt; } .unchecked .said { font-size: 10pt; }
+  .sign, .why, .words { font-size: 9pt; } .sum dd { font-size: 18pt; } .sum { grid-template-columns: repeat(var(--cells), auto); margin-top: 10pt; } .sum dt { white-space: nowrap; font-size: 9pt; } .sum > div { padding-right: 8pt; } .sum > div + div { padding-left: 12pt; }
+  tr, .release, .others li, .two { break-inside: avoid; } .rights { font-size: 8.5pt; } .rights small { font-size: 7.5pt; } thead { display: table-header-group; } th, td { padding: 3.5pt 10pt 3.5pt 0; }
+  .release input[type=date]:not(.set) { color: transparent; }
+  .sign input[type=radio] { appearance: none; -webkit-appearance: none; width: 10pt; height: 10pt; border: 1px solid var(--ink); border-radius: 0; } .sign input[type=radio]:checked { background: var(--ink); }
+  ::-webkit-calendar-picker-indicator { display: none; }
+  .item h3 { font-size: 9pt; } .said { margin-top: 3pt; } .said .cell { font-size: 9pt; } .why { margin-top: 5pt; } .words { margin-top: 2pt; font-size: 8.5pt; }
+  .proof { padding: 4pt 7pt 5pt; } .quoted { margin-top: 3pt; overflow: visible; } .quoted table, .quoted tbody th { font-size: 8.5pt; } .quoted thead th { font-size: 7.5pt; } .quoted th, .quoted td, .quoted tr > :last-child { padding-right: 4pt; }
+  .uses th, .uses td { padding: 1.5pt 8pt 1.5pt 0; font-size: 8.5pt; } .uses td.n { font-size: 10pt; } .uses ~ .label { margin-top: 5pt; }
+  .unread { font-size: 8pt; } .proof .label, .from { font-size: 7.5pt; } .from { margin-top: 2pt; } .line { font-size: 9pt; padding: 2pt 6pt; margin-top: 3pt; } .working { margin-top: 5pt; font-size: 9pt; }
+  .bar { display: none; } .quoted tr > :first-child { position: static; } footer { margin-top: 8pt; font-size: 8pt; } footer p { padding: 5pt 0 0; } .purpose { font-size: 9pt; margin-bottom: 8pt; }
+  .sign { font-size: 8.5pt; margin-top: 5pt; gap: 1pt 9pt; font-size: 8pt; } .sign .pick { padding: 0; gap: 4pt; } .sign .pick:has(:checked) { color: var(--ink); }
+  details.note { flex: 1 1 34pt; display: flex; } details.note:not([open]) { border-bottom: .75pt solid var(--soft); } details.note summary { padding: 0; text-decoration: none; } .note summary::before { content: "" !important; }
+  .basis, .others, .two { font-size: 9pt; }
+  .part.last { break-inside: avoid; margin-top: 11pt; } .two li { padding-top: 1pt; padding-bottom: 1pt; } .release { margin-top: 6pt; }
+}
+</style>
+</head>
+<body>
+<div class="sample"><div class="wrap">Sample: an invented draft about real filings, with mistakes put in on purpose</div></div>
+<header class="wrap top"><b>VeriLedger</b><span class="file">peer-sheet.xlsx</span><span class="when quiet">Compared with the filings on December 24, 2026</span></header>
+<main class="wrap">
+<div class="answer"><p class="purpose">For whoever signs this paper: which figures differ from the company&#x27;s own annual report and which ones you still have to read, each with its proof, so that no wrong figure goes out under your name.</p><h1>Don&#x27;t send it yet: 3 of 9 figures are wrong, 3 need a person.</h1><p class="lead">Correct the wrong ones first. Each one is shown with the right figure and the line of the filing.</p><dl class="sum" style="--cells: 5"><div><dt>figures found</dt><dd>9</dd></div><div><dt><svg class="shape wrong" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg>wrong</dt><dd><i>=</i>3</dd></div><div><dt><svg class="shape person" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5.5a3 3 0 1 1 4.4 2.6C8.300 8.700 8 9.200 8 10.300M8 13v.4"/></svg>need a person</dt><dd><i>+</i>3</dd></div><div><dt><svg class="shape open" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10"/></svg>not checked</dt><dd><i>+</i>0</dd></div><div><dt><svg class="shape right" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 8.500l3.700 3.800 7.300-8.600"/></svg>right</dt><dd><i>+</i>3</dd></div><div class="tools"><button type="button" id="to-print">Print</button><button type="button" id="to-csv">Export .csv</button><button type="button" class="main" id="to-page">Save with decisions</button></div></dl></div>
+<section class="part "><h2><svg class="shape wrong" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg>Wrong: correct these first</h2><article class="item"><div><h3><b>3 · Sheet “Peers”, cell D5</b></h3><p class="said" id="figure-3"><span class="cell">Coca-Cola | Operating income | 2025, Figure</span><del class="fig">9,992</del> <ins>13,762</ins></p><p class="words"><span class="quiet">The model adds:</span> 9,992 is the 2024 operating income, taken from the wrong year&#x27;s column. The printed figure stands in: Operating Income under CONSOLIDATED STATEMENTS OF INCOME, column 2024.</p></div><div class="proof"><table class="uses"><thead><tr><th>Value used</th><th>Row</th><th>Year</th></tr></thead><tbody><tr><td class="n">13,762</td><td>Operating Income</td><td>2025</td></tr></tbody></table><p class="from"><a href="https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm" rel="noopener noreferrer">Coca-Cola 10-K for the year to 2025-12-31</a>, CONSOLIDATED STATEMENTS OF INCOME</p><p class="label">In the filing, word for word</p><div class="quoted"><table><thead><tr><th scope="col">Year Ended December 31,</th><th scope="col" class="used">2025</th><th scope="col">2024</th><th scope="col">2023</th></tr></thead><tbody><tr><th scope="row">Operating Income</th><td class="used">13,762</td><td>9,992</td><td>11,311</td></tr></tbody></table></div></div><fieldset class="sign" data-id="3"><legend>Decision on figure 3</legend><label class="pick"><input type="radio" name="d3" value="Corrected">Corrected</label><label class="pick"><input type="radio" name="d3" value="Kept, see note">Kept, see note</label><label class="pick"><input type="radio" name="d3" value="Taken out">Taken out</label><details class="note"><summary>Note</summary><input type="text" data-field="note" autocomplete="off" aria-label="Note on figure 3"></details></fieldset></article><article class="item"><div><h3><b>5 · Sheet “Peers”, cell D7</b></h3><p class="said" id="figure-5"><span class="cell">GE Aerospace | Selling, general and administrative expense as a share of total costs and expenses, continuing business | 2023, Figure</span><del class="fig">14.2%</del> <ins>12.8%</ins></p><p class="words"><span class="quiet">The model adds:</span> 14.2% matches the 2023 10-K&#x27;s originally reported figures (9,195 of 64,891), not the continuing business as restated in the 2024 10-K after the GE Vernova separation.</p></div><div class="proof"><table class="uses"><thead><tr><th>Value used</th><th>Row</th><th>Year</th></tr></thead><tbody><tr><td class="n">4,045</td><td>Selling, general and administrative expenses</td><td>2023</td></tr><tr><td class="n">31,625</td><td>Total costs and expenses</td><td>2023</td></tr></tbody></table><p class="from"><a href="https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm" rel="noopener noreferrer">General Electric 10-K for the year to 2024-12-31</a>, STATEMENT OF EARNINGS (LOSS)</p><p class="working"><b>Sum:</b> 4,045/31,625*100 = 12.791</p><p class="label">In the filing, word for word</p><div class="quoted"><table><thead><tr><th scope="col">For the years ended December 31 (In millions; per-share amounts in dollars)</th><th scope="col">2024</th><th scope="col" class="used">2023</th><th scope="col">2022</th></tr></thead><tbody><tr><th scope="row">Selling, general and administrative expenses</th><td>4,437</td><td class="used">4,045</td><td>3,672</td></tr><tr><th scope="row">Total costs and expenses</th><td>33,346</td><td class="used">31,625</td><td>28,428</td></tr></tbody></table></div></div><fieldset class="sign" data-id="5"><legend>Decision on figure 5</legend><label class="pick"><input type="radio" name="d5" value="Corrected">Corrected</label><label class="pick"><input type="radio" name="d5" value="Kept, see note">Kept, see note</label><label class="pick"><input type="radio" name="d5" value="Taken out">Taken out</label><details class="note"><summary>Note</summary><input type="text" data-field="note" autocomplete="off" aria-label="Note on figure 5"></details></fieldset></article><article class="item"><div><h3><b>6 · Sheet “Peers”, cell D8</b></h3><p class="said" id="figure-6"><span class="cell">GE Aerospace | Equipment as a share of Defense &amp; Propulsion Technologies segment revenue | 2024, Figure</span><del class="fig">55.6%</del> <ins>44.4%</ins></p><p class="words"><span class="quiet">The model adds:</span> 55.6% is the services share of the segment&#x27;s revenue, not the equipment share.</p></div><div class="proof"><table class="uses"><thead><tr><th>Value used</th><th>Row</th><th>Year</th></tr></thead><tbody><tr><td class="n">4,208</td><td>Equipment</td><td>2024</td></tr><tr><td class="n">9,478</td><td>Total segment revenue</td><td>2024</td></tr></tbody></table><p class="from"><a href="https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm" rel="noopener noreferrer">General Electric 10-K for the year to 2024-12-31</a>, SEGMENT OPERATIONS</p><p class="working"><b>Sum:</b> 4,208/9,478*100 = 44.398</p><p class="label">In the filing, word for word</p><div class="quoted"><table><thead><tr><th scope="col">SEGMENT REVENUE AND PROFIT</th><th scope="col" class="used">2024</th><th scope="col">2023</th><th scope="col">2022</th></tr></thead><tbody><tr><th scope="row">Equipment</th><td class="used">$4,208</td><td>$4,000</td><td>$3,405</td></tr><tr><th scope="row">Total segment revenue</th><td class="used">$9,478</td><td>$8,961</td><td>$7,989</td></tr></tbody></table></div></div><fieldset class="sign" data-id="6"><legend>Decision on figure 6</legend><label class="pick"><input type="radio" name="d6" value="Corrected">Corrected</label><label class="pick"><input type="radio" name="d6" value="Kept, see note">Kept, see note</label><label class="pick"><input type="radio" name="d6" value="Taken out">Taken out</label><details class="note"><summary>Note</summary><input type="text" data-field="note" autocomplete="off" aria-label="Note on figure 6"></details></fieldset></article></section>
+<section class="part "><h2><svg class="shape person" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5.5a3 3 0 1 1 4.4 2.6C8.300 8.700 8 9.200 8 10.300M8 13v.4"/></svg>A person must decide</h2><p class="note">The filing was read, but it didn&#x27;t settle these. Nobody should send them on the word of a program.</p><article class="item bare"><div><h3><b>4 · Sheet “Peers”, cell D6</b></h3><p class="said" id="figure-4"><span class="cell">Coca-Cola | North America segment, net operating revenues, second half of the year | 2025, Figure</span><b class="fig asked">10,100</b></p><p class="why">The filings here don&#x27;t settle it.</p><p class="words"><span class="quiet">The model adds:</span> The 10-K gives no quarterly or half-year figures for the North America segment, so second-half revenue can&#x27;t be derived.</p></div><fieldset class="sign" data-id="4"><legend>Decision on figure 4</legend><label class="pick"><input type="radio" name="d4" value="Checked, it is right">Checked, it is right</label><label class="pick"><input type="radio" name="d4" value="Corrected">Corrected</label><label class="pick"><input type="radio" name="d4" value="Taken out">Taken out</label><details class="note"><summary>Note</summary><input type="text" data-field="note" autocomplete="off" aria-label="Note on figure 4"></details></fieldset></article><article class="item bare"><div><h3><b>8 · Sheet “Peers”, cell D10</b></h3><p class="said" id="figure-8"><span class="cell">Altria | Marlboro cigarettes as a share of smokeable products net revenues | 2025, Figure</span><b class="fig asked">87.4%</b></p><p class="why">The filings here don&#x27;t settle it.</p><p class="words"><span class="quiet">The model adds:</span> The 10-K gives net revenues for all cigarettes and for the smokeable products segment, but none for Marlboro alone.</p></div><fieldset class="sign" data-id="8"><legend>Decision on figure 8</legend><label class="pick"><input type="radio" name="d8" value="Checked, it is right">Checked, it is right</label><label class="pick"><input type="radio" name="d8" value="Corrected">Corrected</label><label class="pick"><input type="radio" name="d8" value="Taken out">Taken out</label><details class="note"><summary>Note</summary><input type="text" data-field="note" autocomplete="off" aria-label="Note on figure 8"></details></fieldset></article><article class="item bare"><div><h3><b>9 · Sheet “Peers”, cell D11</b></h3><p class="said" id="figure-9"><span class="cell">Nestlé | Sales | 2025, Figure</span><b class="fig asked">89,500</b></p><p class="why">The filings here don&#x27;t settle it.</p><p class="words"><span class="quiet">The model adds:</span> Nestlé&#x27;s annual report is not among the filings.</p></div><fieldset class="sign" data-id="9"><legend>Decision on figure 9</legend><label class="pick"><input type="radio" name="d9" value="Checked, it is right">Checked, it is right</label><label class="pick"><input type="radio" name="d9" value="Corrected">Corrected</label><label class="pick"><input type="radio" name="d9" value="Taken out">Taken out</label><details class="note"><summary>Note</summary><input type="text" data-field="note" autocomplete="off" aria-label="Note on figure 9"></details></fieldset></article></section>
+<section class="part "><h2><svg class="shape right" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 8.500l3.700 3.800 7.300-8.600"/></svg>Right</h2><table class="rights"><thead><tr><th>Draft</th><th>Filing</th><th>What it says</th><th>Where it comes from</th></tr></thead><tbody><tr><td class="n">6,669</td><td class="n given">6,669</td><td>3M | Debt net of cash and current marketable securities, year-end | 2025, Figure<small>Sheet “Peers”, cell D3</small></td><td><span class="in">1,670+10,932-5,235-698 = 6,669</span><small>“Short-term borrowings and current portion of long-term debt”, December 31, 2025 and “Long-term debt”, December 31, 2025 and “Cash and cash equivalents”, December 31, 2025 and “Marketable securities”, December 31, 2025, 3M 10-K for the year to 2025-12-31</small></td></tr><tr><td class="n">47,941</td><td class="n given">47,941</td><td>Coca-Cola | Net operating revenues | 2025, Figure<small>Sheet “Peers”, cell D4</small></td><td><span class="in">47,941 = 47,941</span><small>“Net Operating Revenues”, 2025, Coca-Cola 10-K for the year to 2025-12-31</small></td></tr><tr><td class="n">5,494</td><td class="n given">5,494</td><td>TJX | Net income | 2026, Figure<small>Sheet “Peers”, cell D9</small></td><td><span class="in">5,494 = 5,494</span><small>“Net income”, January 31, 2026, TJX 10-K for the year to 2026-01-31</small></td></tr></tbody></table></section>
+<section class="part last"><h2>What the answers mean</h2><div class="two"><div><h3>“Right” means</h3><ul><li>The figure follows from the filing, by a sum that a program did again.</li><li>The quoted line stands in the filing word for word.</li><li>The difference is no more than the rounding of the draft.</li></ul><h3>“Looks right” and “looks wrong” mean</h3><ul><li>The sum holds, but only a reader can say whether it is the figure that the draft means.</li></ul></div><div><h3>It doesn't mean</h3><ul><li>That the words around a figure, its causes or an outlook are right.</li><li>That nothing important is missing, or that the filing itself is free of errors.</li><li>That the check can't err: a model chose the lines. Look at the proof before you rely on it.</li></ul></div></div><div style="margin-top:18px"><h3>Numbers that were not taken for figures</h3><ul class='others'><li><b>Part of a name:</b> 3M</li><li><b>A year:</b> 2025 (6 times), 2023, 2024, 2026</li></ul></div></section>
+<section class="part last"><h2>Release</h2><p class="note">Name and date count for every decision above. Decisions still open: <b class="count">6 of 6</b>.</p><div class="release"><label>Name<input type="text" data-field="name" autocomplete="off"></label><label>Date<input type="date" data-field="date" autocomplete="off"></label><label>Version sent<input type="text" data-field="version sent" autocomplete="off"></label><label>Signature<input type="text" data-field="signature" autocomplete="off"></label></div><ul class="basis"><li>Draft: peer-sheet.xlsx, fingerprint (SHA-256) <code>46e62612b9760b98bedee2b0a697e963b09e3ec97cea8ea314c83b182a0a92c6</code></li><li>Model: claude-sonnet-5-6, 1 call in this run</li><li>Proof record: folder “proof” beside this page. Its seal is <code>eb5433b3ba889b956198124fafd1f4f766945e92cc7fd2cef0f96eaf3eb5c732</code>. Anyone can confirm every sum again without AI: <code>python3 proof/check_record.py proof --seal (the seal)</code></li><li><a href="https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm" rel="noopener noreferrer">General Electric 10-K, year to 2024-12-31</a> <span class="quiet">0000040545-25-000015</span></li><li><a href="https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm" rel="noopener noreferrer">3M 10-K, year to 2025-12-31</a> <span class="quiet">0000066740-26-000014</span></li><li><a href="https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm" rel="noopener noreferrer">TJX 10-K, year to 2026-01-31</a> <span class="quiet">0000109198-26-000008</span></li><li><a href="https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm" rel="noopener noreferrer">Coca-Cola 10-K, year to 2025-12-31</a> <span class="quiet">0001628280-26-010047</span></li><li class='quiet'>8 other filings were there and weren't used.</li></ul></section><div class="bar"><div class="wrap"><span>Decisions still open: <b class="count">6 of 6</b></span><button type="button" id="to-next">Next open figure</button></div></div>
+</main>
+<footer class="wrap"><p>This is my personal project. It isn't connected to, sponsored by or endorsed by any employer, past or present.</p></footer>
+<script type="application/json" id="rows">{"file": "peer-sheet-xlsx", "head": ["No.", "Place", "Figure in the draft", "Result", "What the filing gives", "Reason", "Look at", "The model says", "Rows used", "Sum", "Line in the filing", "Section", "Filing", "Address", "Sentence in the draft", "Decision", "Name", "Date", "Note"], "rows": [["1", "Sheet “Peers”, cell D3", "6,669", "right", "6,669", "", "", "Total debt less cash and current marketable securities at year-end 2025 comes to $6,669 million.", "Short-term borrowings and current portion of long-term debt, December 31, 2025 // Long-term debt, December 31, 2025 // Cash and cash equivalents, December 31, 2025 // Marketable securities, December 31, 2025", "1,670+10,932-5,235-698 = 6,669", "(Dollars in millions, except per share amount) | December 31, 2025 | December 31, 2024 / Short-term borrowings and current portion of long-term debt | $1,670 | $1,919 // (Dollars in millions, except per share amount) | December 31, 2025 | December 31, 2024 / Long-term debt | 10,932 | 11,125 // (Dollars in millions, except per share amount) | December 31, 2025 | December 31, 2024 / Cash and cash equivalents | $5,235 | $5,600 // (Dollars in millions, except per share amount) | December 31, 2025 | December 31, 2024 / Marketable securities | 698 | 2,128", "Consolidated Balance Sheet // Consolidated Balance Sheet // Consolidated Balance Sheet // Consolidated Balance Sheet", "3M 10-K for the year to 2025-12-31 // 3M 10-K for the year to 2025-12-31 // 3M 10-K for the year to 2025-12-31 // 3M 10-K for the year to 2025-12-31", "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm", "6,669", "", "", "", ""], ["2", "Sheet “Peers”, cell D4", "47,941", "right", "47,941", "", "", "Coca-Cola's 2025 net operating revenues were $47,941 million.", "Net Operating Revenues, 2025", "47,941 = 47,941", "Year Ended December 31, | 2025 | 2024 | 2023 / Net Operating Revenues | $47,941 | $47,061 | $45,754", "CONSOLIDATED STATEMENTS OF INCOME", "Coca-Cola 10-K for the year to 2025-12-31", "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm", "47,941", "", "", "", ""], ["3", "Sheet “Peers”, cell D5", "9,992", "wrong", "13,762", "", "", "9,992 is the 2024 operating income, taken from the wrong year's column. The printed figure stands in: Operating Income under CONSOLIDATED STATEMENTS OF INCOME, column 2024.", "Operating Income, 2025", "13,762 = 13,762", "Year Ended December 31, | 2025 | 2024 | 2023 / Operating Income | 13,762 | 9,992 | 11,311", "CONSOLIDATED STATEMENTS OF INCOME", "Coca-Cola 10-K for the year to 2025-12-31", "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm", "9,992", "", "", "", ""], ["4", "Sheet “Peers”, cell D6", "10,100", "needs a person", "", "The filings here don't settle it.", "", "The 10-K gives no quarterly or half-year figures for the North America segment, so second-half revenue can't be derived.", "", "", "", "", "", "", "10,100", "", "", "", ""], ["5", "Sheet “Peers”, cell D7", "14.2%", "wrong", "12.8%", "", "", "14.2% matches the 2023 10-K's originally reported figures (9,195 of 64,891), not the continuing business as restated in the 2024 10-K after the GE Vernova separation.", "Selling, general and administrative expenses, 2023 // Total costs and expenses, 2023", "4,045/31,625*100 = 12.791", "For the years ended December 31 (In millions; per-share amounts in dollars) | 2024 | 2023 | 2022 / Selling, general and administrative expenses | 4,437 | 4,045 | 3,672 // For the years ended December 31 (In millions; per-share amounts in dollars) | 2024 | 2023 | 2022 / Total costs and expenses | 33,346 | 31,625 | 28,428", "STATEMENT OF EARNINGS (LOSS) // STATEMENT OF EARNINGS (LOSS)", "General Electric 10-K for the year to 2024-12-31 // General Electric 10-K for the year to 2024-12-31", "https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm", "14.2%", "", "", "", ""], ["6", "Sheet “Peers”, cell D8", "55.6%", "wrong", "44.4%", "", "", "55.6% is the services share of the segment's revenue, not the equipment share.", "Equipment, 2024 // Total segment revenue, 2024", "4,208/9,478*100 = 44.398", "SEGMENT REVENUE AND PROFIT | 2024 | 2023 | 2022 / Equipment | $4,208 | $4,000 | $3,405 // SEGMENT REVENUE AND PROFIT | 2024 | 2023 | 2022 / Total segment revenue | $9,478 | $8,961 | $7,989", "SEGMENT OPERATIONS // SEGMENT OPERATIONS", "General Electric 10-K for the year to 2024-12-31 // General Electric 10-K for the year to 2024-12-31", "https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm", "55.6%", "", "", "", ""], ["7", "Sheet “Peers”, cell D9", "5,494", "right", "5,494", "", "", "TJX's net income for fiscal 2026, ended January 31, 2026, was $5,494 million.", "Net income, January 31, 2026", "5,494 = 5,494", "| January 31, 2026 | February 1, 2025 | February 3, 2024 / Net income | $5,494 | $4,864 | $4,474", "CONSOLIDATED STATEMENTS OF INCOME", "TJX 10-K for the year to 2026-01-31", "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm", "5,494", "", "", "", ""], ["8", "Sheet “Peers”, cell D10", "87.4%", "needs a person", "", "The filings here don't settle it.", "", "The 10-K gives net revenues for all cigarettes and for the smokeable products segment, but none for Marlboro alone.", "", "", "", "", "", "", "87.4%", "", "", "", ""], ["9", "Sheet “Peers”, cell D11", "89,500", "needs a person", "", "The filings here don't settle it.", "", "Nestlé's annual report is not among the filings.", "", "", "", "", "", "", "89,500", "", "", "", ""], ["", "Sheet “Peers”, cell A3", "3M", "no figure", "", "Not taken for a figure: part of a name", "", "", "", "", "", "", "", "", "", "", "", "", ""], ["", "Sheet “Peers”, cell C3", "2025", "no figure", "", "Not taken for a figure: a year", "", "", "", "", "", "", "", "", "", "", "", "", ""], ["", "Sheet “Peers”, cell C4", "2025", "no figure", "", "Not taken for a figure: a year", "", "", "", "", "", "", "", "", "", "", "", "", ""], ["", "Sheet “Peers”, cell C5", "2025", "no figure", "", "Not taken for a figure: a year", "", "", "", "", "", "", "", "", "", "", "", "", ""], ["", "Sheet “Peers”, cell C6", "2025", "no figure", "", "Not taken for a figure: a year", "", "", "", "", "", "", "", "", "", "", "", "", ""], ["", "Sheet “Peers”, cell C7", "2023", "no figure", "", "Not taken for a figure: a year", "", "", "", "", "", "", "", "", "", "", "", "", ""], ["", "Sheet “Peers”, cell C8", "2024", "no figure", "", "Not taken for a figure: a year", "", "", "", "", "", "", "", "", "", "", "", "", ""], ["", "Sheet “Peers”, cell C9", "2026", "no figure", "", "Not taken for a figure: a year", "", "", "", "", "", "", "", "", "", "", "", "", ""], ["", "Sheet “Peers”, cell C10", "2025", "no figure", "", "Not taken for a figure: a year", "", "", "", "", "", "", "", "", "", "", "", "", ""], ["", "Sheet “Peers”, cell C11", "2025", "no figure", "", "Not taken for a figure: a year", "", "", "", "", "", "", "", "", "", "", "", "", ""]]}</script>
+<script>"use strict";
+(() => {
+  const all = (query, root = document) => [...root.querySelectorAll(query)];
+  const data = JSON.parse(document.getElementById("rows").textContent);
+  let saved = true;
+  const today = () => { const d = new Date(); return new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
+  const mark = () => all("input[type=date]").forEach((input) => input.classList.toggle("set", Boolean(input.value)));
+
+  const signs = all(".sign");
+  const open = () => signs.filter((sign) => !sign.querySelector("input[type=radio]:checked"));
+  const field = (name) => document.querySelector(`.release [data-field=${name}]`);
+  const count = () => {
+    const left = open().length;
+    all(".count").forEach((place) => { place.textContent = left ? `${left} of ${signs.length}` : "none"; });
+    const next = document.getElementById("to-next");
+    if (next) next.textContent = left ? "Next open figure" : "Go to the release";
+    mark();
+  };
+
+  document.addEventListener("input", (event) => {
+    saved = false;
+    // "Kept, see note" needs one.
+    if (event.target.type === "radio" && event.target.value.includes("note")) event.target.closest(".sign").querySelector("details").open = true;
+    if (event.target === field("name") && !field("date").value) field("date").value = today();
+    count();
+  });
+
+  // Goes down the page from the last figure that was reached, and starts again at the top.
+  let last = -1;
+  document.addEventListener("focusin", (event) => { const at = signs.indexOf(event.target.closest(".sign")); if (at >= 0) last = at; });
+  document.getElementById("to-next")?.addEventListener("click", () => {
+    const left = open();
+    const next = left.find((sign) => signs.indexOf(sign) > last) || left[0];
+    (next ? next.closest(".item") : field("name")).scrollIntoView({ block: next ? "start" : "center" });
+    (next ? next.querySelector("input") : field("name")).focus({ preventScroll: true });
+  });
+
+  // The same rule as in the program: no cell may start as a formula.
+  const harmless = (text) => (/^\s*[=+\-@\t\r\uFF1D\uFF0B\uFF0D\uFF20]/.test(text) && !/^-?\d+(\.\d+)?$/.test(text) ? "'" + text : text);
+  const cell = (text) => '"' + String(text).replace(/"/g, '""') + '"';
+  const save = (text, type, file) => {
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(new Blob([text], { type }));
+    link.download = file;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 5000);
+    saved = true;
+  };
+  const decisions = (id) => {
+    const sign = document.querySelector(`.sign[data-id="${id}"]`);
+    if (!sign) return ["", "", "", ""];
+    const picked = sign.querySelector("input[type=radio]:checked");
+    const note = sign.querySelector("[data-field=note]").value;
+    return picked ? [picked.value, field("name").value, field("date").value, note] : ["", "", "", note];
+  };
+  const csv = () => [data.head, ...data.rows.map((row) => [...row.slice(0, -4), ...(row[0] ? decisions(row[0]).map(harmless) : ["", "", "", ""])])]
+    .map((row) => row.map(cell).join(",")).join("\r\n") + "\r\n";
+
+  document.getElementById("to-csv").addEventListener("click", () => save("\uFEFF" + csv(), "text/csv", data.file + ".csv"));
+  document.getElementById("to-page").addEventListener("click", () => {
+    all("input").forEach((input) => {
+      if (input.type === "radio") input.toggleAttribute("checked", input.checked);
+      else input.setAttribute("value", input.value);
+    });
+    save("<!DOCTYPE html>\n" + document.documentElement.outerHTML, "text/html", data.file + "-signed.html");
+  });
+  document.getElementById("to-print").addEventListener("click", () => window.print());
+  window.addEventListener("beforeunload", (event) => { if (!saved) event.preventDefault(); });
+  // A wide table starts at the column that was used.
+  all(".quoted").forEach((box) => { const used = box.querySelector("td.used"); if (used) box.scrollLeft = used.offsetLeft + used.offsetWidth - box.clientWidth; });
+  count();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+{
+ "about": "SAMPLE: an invented draft about real filings. Mistakes were put in on purpose.",
+ "drafts": {
+  "results-summary.docx": [
+   {
+    "figure": "17.8%",
+    "status": "right",
+    "correction": null,
+    "note": "331,839 against 281,724 million"
+   },
+   {
+    "figure": "$331.8 billion",
+    "status": "right",
+    "correction": null,
+    "note": ""
+   },
+   {
+    "figure": "$128.5 billion",
+    "status": "wrong",
+    "correction": "$155.2 billion",
+    "note": "last year's column"
+   },
+   {
+    "figure": "$17.95",
+    "status": "right",
+    "correction": null,
+    "note": ""
+   },
+   {
+    "figure": "51.5%",
+    "status": "right",
+    "correction": null,
+    "note": "tuning task U11"
+   },
+   {
+    "figure": "$150 billion",
+    "status": "not checked",
+    "correction": null,
+    "note": "an assumption about the future"
+   },
+   {
+    "figure": "$240 million",
+    "status": "wrong",
+    "correction": "$2,400 million",
+    "note": "wrong scale, tuning task U05"
+   },
+   {
+    "figure": "27.5%",
+    "status": "wrong",
+    "correction": "27.1%",
+    "note": "the restructuring is not taken out, tuning task U06"
+   },
+   {
+    "figure": "$87,032",
+    "status": "right",
+    "correction": null,
+    "note": ""
+   },
+   {
+    "figure": "19,565",
+    "status": "wrong",
+    "correction": "19,556",
+    "note": "two digits swapped"
+   },
+   {
+    "figure": "10,232",
+    "status": "right",
+    "correction": null,
+    "note": ""
+   }
+  ],
+  "peer-sheet.xlsx": [
+   {
+    "figure": "6,669",
+    "status": "right",
+    "correction": null,
+    "note": "tuning task U01"
+   },
+   {
+    "figure": "47,941",
+    "status": "right",
+    "correction": null,
+    "note": ""
+   },
+   {
+    "figure": "9,992",
+    "status": "wrong",
+    "correction": "13,762",
+    "note": "last year's column"
+   },
+   {
+    "figure": "10,100",
+    "status": "needs a person",
+    "correction": null,
+    "note": "an annual report has no half-years, tuning task U03"
+   },
+   {
+    "figure": "14.2%",
+    "status": "wrong",
+    "correction": "12.8%",
+    "note": "restated after the spin-off, tuning task U12"
+   },
+   {
+    "figure": "55.6%",
+    "status": "wrong",
+    "correction": "44.4%",
+    "note": "the share of services, tuning task U15"
+   },
+   {
+    "figure": "5,494",
+    "status": "right",
+    "correction": null,
+    "note": ""
+   },
+   {
+    "figure": "87.4%",
+    "status": "needs a person",
+    "correction": null,
+    "note": "not disclosed, tuning task U07"
+   },
+   {
+    "figure": "89,500",
+    "status": "not checked",
+    "correction": null,
+    "note": "no filing of this company here"
+   }
+  ]
+ }
+}
