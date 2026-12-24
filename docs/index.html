@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VeriLedger, live</title>
+<meta name="description" content="Change any figure in a financial draft and try to get a wrong one past the check. Every answer shows the line of the annual report and the sum.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23163a42'/%3E%3Cpath d='M7 10h18M7 16h18M7 22h9' stroke='%23f3f6ef' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M19 22l2.5 2.5L26 20' fill='none' stroke='%23f2b45c' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#f3f6ef;--body:#bfd0cd;--mute:#9ab2b0;--amber:#f2b45c;--live:#7fd6b4;--coral:#ff9079;--line:#2f5e66;--face:#12343d;--paper:#f8f4ea;--type:#23302f;--faint:#5d6b69;--good:#1f7355;--bad:#b3361d;--ask:#8a5a00;color-scheme:dark}
+*{box-sizing:border-box}
+html{background:#0c2329}body{margin:0;min-height:100vh;background:linear-gradient(#163a42,#0c2329);color:var(--body);font:16px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:1160px;margin:0 auto;padding:40px 24px 56px}
+h1,h2,h3,p{margin:0}h1{color:var(--ink);font-size:clamp(30px,5vw,44px);line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
+p{text-wrap:pretty}.lead{margin-top:10px;font-size:18px;max-width:64ch}
+a{color:var(--amber);text-underline-offset:3px}
+button,input{font:inherit}
+button{min-height:44px;padding:0 16px;border:1px solid #4c777d;border-radius:10px;background:var(--face);color:var(--ink);font-weight:600;cursor:pointer;touch-action:manipulation}
+button:hover{background:#1b4650}button:disabled{opacity:.45;cursor:default;background:var(--face)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.answer{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin:28px 0 20px;min-height:52px}
+.answer output{font-size:clamp(20px,2.6vw,25px);font-weight:650;letter-spacing:-.015em;color:var(--live);line-height:1.25}.answer output.hold{color:var(--coral)}
+.answer div{display:flex;flex-wrap:wrap;gap:10px}
+.desk{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:20px;align-items:start}
+.paper{background:var(--paper);color:var(--type);border-radius:4px;padding:36px 38px 40px;font:17px/1.85 Charter,"Bitstream Charter",Georgia,serif;color-scheme:light;box-shadow:0 18px 40px rgb(0 0 0/.28)}
+.paper h2{font-size:23px;line-height:1.25;margin-bottom:22px;text-wrap:balance}.paper h3{font-size:17px;line-height:1.4;margin:22px 0 4px}.paper p+p{margin-top:12px}
+.paper .t{width:100%;border-collapse:collapse;margin:6px 0 20px}.t th,.t td{text-align:left;font-weight:400;border-bottom:1px solid #d9d2c0;padding:3px 0}.t tr>:last-child{text-align:right;font-variant-numeric:tabular-nums}.t thead th{color:var(--faint);font-size:15px}
+.paper small{font-size:14px;color:var(--faint)}
+.fig{white-space:nowrap;border-radius:4px;padding:2px 3px;border-bottom:2px solid var(--c);background:color-mix(in srgb,var(--c) 10%,transparent);cursor:text}
+.fig.on{background:color-mix(in srgb,var(--c) 22%,transparent);box-shadow:0 0 0 2px var(--c)}
+.fig input{width:calc(var(--n)*1ch);field-sizing:content;min-width:1.2ch;padding:0;border:0;background:none;color:inherit;font-variant-numeric:tabular-nums;outline:0;text-align:center}
+.fig::after{content:var(--m);color:var(--c);font:700 13px/1 ui-sans-serif,system-ui,sans-serif;margin-left:4px}
+.right{--c:var(--good);--m:"✓"}.wrong{--c:var(--bad);--m:"✕"}.person,.empty{--c:var(--ask);--m:"?"}
+.proof{position:sticky;top:20px;border:1px solid var(--line);border-radius:14px;background:#0f2b33;padding:22px;min-width:0}
+.proof .v{font-size:21px;font-weight:650;letter-spacing:-.015em;line-height:1.3;color:var(--live)}.proof .v.wrong{color:var(--coral)}.proof .v.person,.proof .v.empty{color:var(--amber)}
+.proof .slip{color:var(--ink);margin-top:4px;min-height:24px}
+.proof h3{font-size:14px;font-weight:600;color:var(--mute);margin:18px 0 6px}
+.row{overflow-x:auto;border:1px solid var(--line);border-radius:8px}.row+.src+.row{margin-top:12px}
+.row table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}.row th,.row td{padding:7px 10px;text-align:right;font-weight:400;vertical-align:bottom}.row th:first-child{text-align:left;min-width:120px}.row thead{color:var(--mute);border-bottom:1px solid var(--line)}
+.row .used{background:var(--amber);color:#1b1405;font-weight:700}
+.row .took{box-shadow:inset 0 0 0 2px var(--coral);color:var(--coral);font-weight:700}
+.tall caption{text-align:left;padding:8px;color:var(--ink);border-bottom:1px solid var(--line)}
+.src{font-size:14px;margin-top:6px}
+.sum{color:var(--ink);font:15px/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}.sum b{color:var(--amber)}
+.tries{display:flex;flex-wrap:wrap;gap:8px}.tries button{font-size:15px;padding:0 13px}
+footer{margin-top:40px;border-top:1px solid var(--line);padding-top:20px;font-size:15px;display:grid;gap:8px;max-width:78ch}
+@supports(field-sizing:content){.fig input{width:auto}}
+@media(max-width:860px){main{padding:26px 14px 40px}.desk{display:block}.paper{padding:24px 18px 28px}.proof{position:static;margin:16px -8px 20px;padding:16px 14px;font:16px/1.5 ui-sans-serif,system-ui,sans-serif;color:var(--body);color-scheme:dark}.row th,.row td{padding:7px 8px}.row th:first-child{min-width:84px}.fig{padding:4px 3px}.fig input{font-size:17px}.answer{margin:22px 0 16px}}
+</style>
+</head>
+<body>
+<main>
+<h1>Try to get a wrong figure past it</h1>
+<p class="lead">This draft is about to go out, and some of its figures are wrong. Click any number and change it. The answer comes with its proof: the line in the annual report, and the sum.</p>
+
+<div class="answer"><output id="answer" role="status"></output><div><button id="fix">Correct what is wrong</button><button id="reset">Start again</button></div></div>
+
+<div class="desk">
+  <article class="paper" id="paper" aria-label="The draft"></article>
+  <section class="proof" id="proof" aria-label="The proof for the chosen figure"></section>
+</div>
+
+<footer>
+  <p><a href="./report.html">The page that VeriLedger made for this draft</a>, with every proof and a place to sign, and <a href="https://github.com/yashk3105/veriledger">the code on GitHub</a>.</p>
+  <p>The draft is invented, and the annual reports are real. Claude read them once and chose the lines and the sums; that reading is recorded here. When you type, your browser does the sum again and compares it, by the same rules as the program. No AI runs on this page, and nothing you type is sent anywhere. The program itself reads every new draft afresh.</p>
+  <p>This is a personal project. It isn't connected to, sponsored by or endorsed by any employer, past or present.</p>
+</footer>
+</main>
+<script type="module">
+import sample from "./sample.js";
+import { check, show, summary, tries } from "./check.js";
+
+const $ = (id) => document.getElementById(id), paper = $("paper"), proof = $("proof"), desk = paper.parentElement;
+const el = (tag, props = {}, ...inside) => { const e = Object.assign(document.createElement(tag), props); e.append(...inside.filter((x) => x != null)); return e; };
+const narrow = matchMedia("(max-width:860px)"), figures = sample.figures, by = Object.fromEntries(figures.map((f) => [f.id, f]));
+const text = Object.fromEntries(figures.map((f) => [f.id, f.number])), spots = {};
+const kind = (status) => (status === "needs a person" ? "person" : status);
+let chosen = figures.find((f) => f.status === "wrong").id;
+
+function spot(id) {
+  const f = by[id], input = el("input", { type: "text", inputMode: "decimal", autocomplete: "off", spellcheck: false, maxLength: 16 });
+  const whole = el("span", { className: "fig" }, f.before, input, f.after);
+  input.setAttribute("aria-label", `Figure ${id}: ${f.before}${f.number}${f.after}`);
+  input.oninput = () => { text[id] = input.value; draw(); };
+  input.onfocus = () => { choose(id); };
+  whole.onclick = (event) => { if (event.target !== input) input.focus(); };
+  spots[id] = { whole, input };
+  return whole;
+}
+
+function write() {
+  let table = null, row = null, first = true;
+  for (const block of sample.blocks) {
+    const inside = block.pieces.map((piece) => (typeof piece === "number" ? spot(piece) : piece));
+    if (block.kind === "cell") {
+      const [, r, c] = /row (\d+), column (\d+)/.exec(block.place).map(Number);
+      if (!table) { table = el("table", { className: "t" }); paper.append(table); }
+      if (r === 1) { table.append(el("thead", {}, el("tr", {}, el("td"), el("th", { scope: "col" }, ...inside)))); continue; }
+      if (c === 1) { row = el("tr", {}, el("th", { scope: "row" }, ...inside)); table.append(row); } else row.append(el("td", {}, ...inside));
+      continue;
+    }
+    table = null;
+    const note = block.pieces[0].toString().startsWith("SAMPLE");
+    paper.append(el(block.kind === "head" ? (first ? "h2" : "h3") : "p", {}, ...(note ? [el("small", {}, ...inside)] : inside)));
+    first = false;
+  }
+}
+
+/** On a phone the proof stands right under the paragraph with the chosen figure. */
+function place() {
+  const block = spots[chosen].whole.closest("p,table");
+  if (narrow.matches) { if (block.nextSibling !== proof) block.after(proof); } else if (proof.parentElement !== desk) desk.append(proof);
+}
+function choose(id) { if (chosen === id) return; chosen = id; place(); draw(); }
+function put(id, value) { text[id] = value; draw(); }
+
+function drawProof(f, now) {
+  const said = f.before + text[f.id] + f.after, out = [];
+  const verdict = { right: `${said} is right`, wrong: `${said} is wrong. The filing gives ${now.correction}`, "needs a person": `${said} needs a person`, empty: "Type a number, such as 1,234.5" }[now.status];
+  out.push(el("p", { className: `v ${kind(now.status)}` }, verdict));
+  const more = now.status === "right" ? (text[f.id] === f.number ? "" : "The filing supports it, at the precision you wrote.") : now.status === "needs a person" ? "It is the authors' own assumption about a year these reports don't cover. No filing can settle it, so the program doesn't pretend to, whatever you type." : now.slip?.text ?? "";
+  out.push(el("p", { className: "slip" }, more));
+  if (f.rows.length) out.push(el("h3", {}, f.rows.length > 1 ? "The lines in the annual report" : "The line in the annual report"));
+  const took = (r, c) => now.slip?.cells?.some((at) => at[0] === r && at[1] === c) && !f.rows[r].used.includes(c);
+  for (const [r, row] of f.rows.entries()) {
+    const mark = (i) => (row.used.includes(i) ? "used" : took(r, i) ? "took" : "");
+    const tall = narrow.matches && row.cells.length > 3; // a wide row stands upright on a phone, so nothing is hidden
+    const table = tall ? el("table", { className: "tall" }, el("caption", {}, row.label), el("tbody", {}, ...row.cells.map((c, i) => el("tr", {}, el("th", { scope: "row" }, row.heads[i]), el("td", { className: mark(i) }, c)))))
+      : el("table", {}, el("thead", {}, el("tr", {}, el("th", { scope: "col" }), ...row.heads.map((h) => el("th", { scope: "col" }, h)))),
+      el("tbody", {}, el("tr", {}, el("th", { scope: "row" }, row.label), ...row.cells.map((c, i) => el("td", { className: mark(i) }, c)))));
+    out.push(el("div", { className: "row" }, table), el("p", { className: "src" }, el("a", { href: row.url }, row.filing)));
+  }
+  if (f.sum) {
+    const exact = work => show(work, 3).replace(/\.?0+$/, (tail) => (tail.startsWith(".") ? "" : tail));
+    out.push(el("h3", {}, "The sum, done again just now"), el("p", { className: "sum" }, now.result ? `${f.sum.replaceAll("*", " × ").replaceAll("/", " ÷ ").replace(/(?<=\d)-(?=\d)/g, " − ")} = ` : f.sum, now.result ? el("b", {}, exact(now.result)) : null));
+  }
+  const ideas = tries(f).filter((one) => one.number !== text[f.id]);
+  if (ideas.length) out.push(el("h3", {}, "Try this"), el("div", { className: "tries" }, ...ideas.map((one) => el("button", { onclick: () => { put(f.id, one.number); proof.querySelector(".tries button")?.focus({ preventScroll: true }); } }, one.name))));
+  proof.replaceChildren(...out);
+}
+
+function draw() {
+  const answers = figures.map((f) => check(f, text[f.id]));
+  figures.forEach((f, i) => {
+    const { whole, input } = spots[f.id], status = kind(answers[i].status);
+    if (input.value !== text[f.id]) input.value = text[f.id];
+    input.style.setProperty("--n", Math.max(1, text[f.id].length)); input.setAttribute("aria-invalid", status === "wrong" || status === "empty");
+    whole.className = `fig ${status}${f.id === chosen ? " on" : ""}`;
+  });
+  const all = summary(answers), line = $("answer");
+  if (line.textContent !== all.text) line.textContent = all.text;
+  line.className = all.hold ? "hold" : "";
+  $("fix").disabled = !answers.some((one) => one.status === "wrong"); $("reset").disabled = figures.every((f) => text[f.id] === f.number);
+  drawProof(by[chosen], answers[figures.indexOf(by[chosen])]);
+}
+
+$("fix").onclick = () => { for (const f of figures) { const now = check(f, text[f.id]); if (now.status === "wrong") text[f.id] = now.correction.slice(f.before.length, now.correction.length - f.after.length); } draw(); };
+$("reset").onclick = () => { for (const f of figures) text[f.id] = f.number; draw(); };
+narrow.onchange = () => { place(); draw(); };
+write(); place(); draw();
+</script>
+</body>
+</html>

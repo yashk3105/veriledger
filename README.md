@@ -1,6 +1,25 @@
-# VeriLedger
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./images/hero-phone.svg">
+    <img alt="VeriLedger checks every figure of a draft against the annual report. The draft says operating income was $128.5 billion. That is wrong: the filing gives $155.2 billion. In a test with 173 figures, 41 of 41 wrong figures were caught, and none was passed as right." src="./images/hero.svg" width="840">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://yashk3105.github.io/veriledger/"><strong>Try it live</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#the-problem">The problem</a>
+  &nbsp;·&nbsp;
+  <a href="#how-well-it-works">How well it works</a>
+  &nbsp;·&nbsp;
+  <a href="#try-it">Run it</a>
+  &nbsp;·&nbsp;
+  <a href="#how-it-works">How it works</a>
+</p>
 
 **For finance, audit and research teams that sign off on figures: check every figure of a draft against the company's annual report before it goes out, and get a proof for each one that a second person can confirm in seconds.**
+
+**[Try to get a wrong figure past it](https://yashk3105.github.io/veriledger/):** change any number in a draft, and see the line of the annual report and the sum that catch it.
 
 This is my personal project. It isn't connected to, sponsored by or endorsed by any employer, past or present.
 
@@ -27,7 +46,7 @@ veriledger check samples/results-summary.docx
 | Core selling, general and administrative expense was 27.5% of net sales | 27.1% | the restructuring wasn't taken out |
 | Cash flow from operating activities: 19,565 | 19,556 | two digits swapped |
 
-The page beside your draft shows, for each of them, the row, the year, the line of the filing under its own headings, and the sum. You decide with one click per open figure, add a note if you want one, and sign once at the end. The same content is there as `.csv` and `.json`. Open [the finished page](samples/reports/results-summary.html) in a browser to see it. The draft is invented, the filings are real.
+The page beside your draft shows, for each of them, the row, the year, the line of the filing under its own headings, and the sum. You decide with one click per open figure, add a note if you want one, and sign once at the end. The same content is there as `.csv` and `.json`. Here is [the finished page](https://yashk3105.github.io/veriledger/report.html). The draft is invented, the filings are real.
 
 The draft itself is never changed. It can be a Word, Excel, `.csv`, `.md` or `.txt` file, or a folder of them.
 
@@ -117,6 +136,7 @@ The cover page inside the filing says whose it is and for which year. A file tha
 | `data/snapshot` | 12 annual reports, each with its address and SHA-256 |
 | `samples` | Two short drafts with mistakes, their key and the finished pages |
 | `evals` | Two long drafts with 173 figures, their key and the program that compares |
+| `docs` | The live page |
 | `tests` | The tests |
 
 ```bash
