@@ -3,22 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VeriLedger, live</title>
-<meta name="description" content="Change any figure in a financial draft and try to get a wrong one past the check. Every answer shows the line of the annual report and the sum.">
+<title>VeriLedger: every figure in a report, checked against the source</title>
+<meta name="description" content="For finance, audit and research teams. VeriLedger checks every figure of a draft against the company's annual report and shows a proof for each one. Change a number and try to get a wrong one past it.">
+<link rel="canonical" href="https://yashk3105.github.io/veriledger/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yashk3105.github.io/veriledger/">
+<meta property="og:title" content="VeriLedger: every figure in a report, checked against the source">
+<meta property="og:description" content="For finance, audit and research teams. VeriLedger checks every figure of a draft against the company's annual report and shows a proof for each one. Change a number and try to get a wrong one past it.">
+<meta property="og:image" content="https://yashk3105.github.io/veriledger/images/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="VeriLedger. A draft says operating income was $128.5 billion; the annual report gives $155.2 billion.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23163a42'/%3E%3Cpath d='M7 10h18M7 16h18M7 22h9' stroke='%23f3f6ef' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M19 22l2.5 2.5L26 20' fill='none' stroke='%23f2b45c' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
 :root{--ink:#f3f6ef;--body:#bfd0cd;--mute:#9ab2b0;--amber:#f2b45c;--live:#7fd6b4;--coral:#ff9079;--line:#2f5e66;--face:#12343d;--paper:#f8f4ea;--type:#23302f;--faint:#5d6b69;--good:#1f7355;--bad:#b3361d;--ask:#8a5a00;color-scheme:dark}
 *{box-sizing:border-box}
 html{background:#0c2329}body{margin:0;min-height:100vh;background:linear-gradient(#163a42,#0c2329);color:var(--body);font:16px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
-main{max-width:1160px;margin:0 auto;padding:40px 24px 56px}
-h1,h2,h3,p{margin:0}h1{color:var(--ink);font-size:clamp(30px,5vw,44px);line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
-p{text-wrap:pretty}.lead{margin-top:10px;font-size:18px;max-width:64ch}
+main,.top{max-width:1208px;margin:0 auto;padding:0 24px}main{padding-bottom:56px}
+h1,h2,h3,p{margin:0}h1{color:var(--ink);font-size:clamp(28px,3vw,38px);line-height:1.14;letter-spacing:-.025em;text-wrap:balance}
+p{text-wrap:pretty}.lead{margin-top:12px;font-size:17px;max-width:68ch;text-wrap:balance}.lead .short{display:none}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;font-size:14px}
+.top b{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:18px;font-weight:650;letter-spacing:-.015em}.top svg{width:26px;height:26px;display:block}
+.top span{white-space:nowrap;display:flex;align-items:center;gap:18px}.top a{display:flex;align-items:center;min-height:44px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 392px;gap:28px 56px;align-items:center;padding:12px 0 22px}
+.eye{color:var(--amber);font-size:15px;font-weight:600;margin-bottom:8px}
+.nums{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:16px;margin:0}
+.nums div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.nums dt{font-size:14px;line-height:1.35;margin-top:4px}.nums dd{margin:0;color:var(--amber);font:500 30px/1.15 ui-monospace,Menlo,monospace;letter-spacing:-.04em;white-space:nowrap}
+.key{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;line-height:1.45}
+.task{color:var(--ink);font-size:17px;padding-top:16px;border-top:1px solid var(--line)}.task b{color:var(--amber);font-weight:650}
 a{color:var(--amber);text-underline-offset:3px}
 button,input{font:inherit}
 button{min-height:44px;padding:0 16px;border:1px solid #4c777d;border-radius:10px;background:var(--face);color:var(--ink);font-weight:600;cursor:pointer;touch-action:manipulation}
 button:hover{background:#1b4650}button:disabled{opacity:.45;cursor:default;background:var(--face)}
 :focus-visible{outline:3px solid var(--amber);outline-offset:2px}
-.answer{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin:28px 0 20px;min-height:52px}
+.answer{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin:10px 0 14px;min-height:44px}
 .answer output{font-size:clamp(20px,2.6vw,25px);font-weight:650;letter-spacing:-.015em;color:var(--live);line-height:1.25}.answer output.hold{color:var(--coral)}
 .answer div{display:flex;flex-wrap:wrap;gap:10px}
 .desk{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:20px;align-items:start}
@@ -43,21 +62,67 @@ button:hover{background:#1b4650}button:disabled{opacity:.45;cursor:default;backg
 .src{font-size:14px;margin-top:6px}
 .sum{color:var(--ink);font:15px/1.6 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}.sum b{color:var(--amber)}
 .tries{display:flex;flex-wrap:wrap;gap:8px}.tries button{font-size:15px;padding:0 13px}
-footer{margin-top:40px;border-top:1px solid var(--line);padding-top:20px;font-size:15px;display:grid;gap:8px;max-width:78ch}
+.more{margin-top:56px}.more h2{color:var(--ink);font-size:24px;line-height:1.25;letter-spacing:-.02em}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;margin:18px 0 0;padding:0}.cards li{border:1px solid var(--line);border-radius:14px;background:#0f2b33;padding:22px}
+.cards h3{color:var(--ink);font-size:18px;letter-spacing:-.01em;margin-bottom:6px}.go{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px}.pair p{margin-top:10px;max-width:60ch}.pair .go{margin-top:2px}
+footer{margin-top:44px;border-top:1px solid var(--line);padding-top:20px;font-size:15px;display:grid;gap:8px;max-width:78ch}
 @supports(field-sizing:content){.fig input{width:auto}}
-@media(max-width:860px){main{padding:26px 14px 40px}.desk{display:block}.paper{padding:24px 18px 28px}.proof{position:static;margin:16px -8px 20px;padding:16px 14px;font:16px/1.5 ui-sans-serif,system-ui,sans-serif;color:var(--body);color-scheme:dark}.row th,.row td{padding:7px 8px}.row th:first-child{min-width:84px}.fig{padding:4px 3px}.fig input{font-size:17px}.answer{margin:22px 0 16px}}
+@media(max-width:1000px){.hero{grid-template-columns:minmax(0,1fr);gap:18px}.nums{justify-content:start;gap:16px 36px}.hero aside{max-width:560px}}
+@media(max-width:860px){main,.top{padding:0 14px}main{padding-bottom:40px}.cards,.pair{grid-template-columns:minmax(0,1fr)}.cards{gap:12px}.more{margin-top:40px}.desk{display:block}.paper{padding:24px 18px 28px}.proof{position:static;margin:16px -8px 20px;padding:16px 14px;font:16px/1.5 ui-sans-serif,system-ui,sans-serif;color:var(--body);color-scheme:dark}.row th,.row td{padding:7px 8px}.row th:first-child{min-width:84px}.fig{padding:4px 3px}.fig input{font-size:17px}.answer{margin:8px 0 16px}}
+@media(max-width:600px){.top{min-height:48px;font-size:13px}.top span{gap:12px}.hero{padding:6px 0 14px;gap:14px}.eye{font-size:14px;line-height:1.4;margin-bottom:6px}.lead{font-size:16px;line-height:1.45;margin-top:8px}.lead .long{display:none}.lead .short{display:inline}.nums{grid-template-columns:auto auto auto;justify-content:space-between;gap:10px}.nums dd{font-size:24px}.nums dt{font-size:13px;margin-top:2px}.key{margin-top:10px;padding-top:8px;font-size:13px;line-height:1.4}.task{font-size:16px;line-height:1.4;padding-top:12px}}
+@media(max-width:380px){.top{gap:8px}.top span{gap:9px}.top b{font-size:16px;gap:7px}.top svg{width:22px;height:22px}}
 </style>
 </head>
 <body>
+<header class="top">
+  <b><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x=".7" y=".7" width="30.6" height="30.6" rx="7" fill="#163a42" stroke="#4c777d" stroke-width="1.4"/><path d="M7 10h18M7 16h18M7 22h9" stroke="#f3f6ef" stroke-width="2.4"/><path d="M19 22l2.5 2.5L26 20" stroke="#f2b45c" stroke-width="2.6"/></svg>VeriLedger</b>
+  <span>Personal project <a href="https://github.com/yashk3105/veriledger">Code on GitHub</a></span>
+</header>
 <main>
-<h1>Try to get a wrong figure past it</h1>
-<p class="lead">This draft is about to go out, and some of its figures are wrong. Click any number and change it. The answer comes with its proof: the line in the annual report, and the sum.</p>
+<div class="hero">
+  <div>
+    <p class="eye">For finance, audit and research teams that sign off on figures</p>
+    <h1>Every figure in your report, checked against the source before you sign.</h1>
+    <p class="lead"><span class="long">A wrong number looks just like a right one. VeriLedger checks every figure of a draft against the company's annual report, skips none, and shows a proof for each: the line in the filing and the sum.</span><span class="short">VeriLedger checks every figure of a draft against the annual report, and shows a proof for each.</span></p>
+  </div>
+  <aside aria-label="The result of the test">
+    <dl class="nums">
+      <div><dt>figures in two<br>test drafts</dt><dd>173</dd></div>
+      <div><dt>wrong figures<br>caught</dt><dd>41 of 41</dd></div>
+      <div><dt>wrong figures<br>passed as right</dt><dd>0</dd></div>
+    </dl>
+    <p class="key">The answer key was fixed before the test. The drafts are invented; the filings are real SEC annual reports.</p>
+  </aside>
+</div>
 
+<p class="task"><b>Your turn:</b> click any number in the draft and change it. Try to get a wrong one past the check.</p>
 <div class="answer"><output id="answer" role="status"></output><div><button id="fix">Correct what is wrong</button><button id="reset">Start again</button></div></div>
 
 <div class="desk">
   <article class="paper" id="paper" aria-label="The draft"></article>
   <section class="proof" id="proof" aria-label="The proof for the chosen figure"></section>
+</div>
+
+<section class="more" aria-labelledby="get">
+  <h2 id="get">What you get</h2>
+  <ul class="cards">
+    <li><h3>Nothing skipped</h3><p>Code finds and counts every figure, so none is left out in silence.</p></li>
+    <li><h3>A proof for each figure</h3><p>The line of the filing, word for word, and the sum done again. A second person can confirm it in seconds.</p></li>
+    <li><h3>One page to sign</h3><p>Right, wrong with the correction, or “needs a person”. You decide the open ones and sign once.</p><a class="go" href="./report.html">See the finished page</a></li>
+  </ul>
+</section>
+
+<div class="more pair">
+  <section aria-labelledby="how">
+    <h2 id="how">How it works</h2>
+    <p>Claude reads the draft and the filings. A program proves each answer. It is as accurate as Claude, skips nothing, and gives a proof for each figure.</p>
+  </section>
+  <section aria-labelledby="evidence">
+    <h2 id="evidence">The evidence</h2>
+    <p>Two test drafts hold 173 figures: 114 right, 41 wrong on purpose, 18 that no filing can settle. VeriLedger caught all 41 and passed none as right. The key was fixed beforehand.</p>
+    <a class="go" href="https://github.com/yashk3105/veriledger">Read the code and the test</a>
+  </section>
 </div>
 
 <footer>
