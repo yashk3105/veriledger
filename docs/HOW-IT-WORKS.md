@@ -9,7 +9,7 @@
   CODE finds and numbers every figure
     |
     v
-  CLAUDE reads the draft and the filings, and answers for each number:
+  THE AI REVIEWER reads the draft and the filings, and answers for each number:
          right or wrong, which lines, which sum
     |
     v
@@ -24,5 +24,5 @@
 ```
 
 - **An answer whose proof fails goes back once**, with what was wrong about the proof, but without the value that was expected. So the model can't bend a sum to fit.
-- **Claude sees one folder** with the draft and the filings. It has no web, no other files, and none of your settings or keys.
+- **The AI reviewer sees one folder** with the draft and the filings. It has no web, no other files, and none of your settings or keys.
 - **Amounts are exact decimals.** Sums are read by a small parser that knows only arithmetic.

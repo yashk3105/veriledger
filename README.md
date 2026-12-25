@@ -13,7 +13,7 @@
 
 **For finance, audit and research teams that sign off on figures.** A wrong number in a report looks just like a right one. VeriLedger checks every figure of a draft against the company's annual report and gives a proof for each: the line in the filing and the sum.
 
-- **As accurate as Claude.** Claude reads the draft and the filings.
+- **As accurate as a strong AI reviewer.** An AI reviewer reads the draft and the filings.
 - **Skips nothing.** Code finds and counts every figure.
 - **A proof for each figure.** Code looks up each quote word for word and does each sum again.
 

@@ -88,7 +88,8 @@ def test_the_score_counts_what_is_missing_and_what_is_wrong(tmp_path):
 
 
 @pytest.mark.parametrize(
-    "model, name", [("claude-sonnet-5-6", "Claude Sonnet 5.6"), ("claude-haiku-5-5", "Claude Haiku 5.5")]
+    "model, name",
+    [("claude-sonnet-5-6", "the stronger AI reviewer"), ("claude-haiku-5-5", "the cheaper AI reviewer")],
 )
 def test_the_published_numbers_come_from_the_saved_checks(model, name):
     counts, _ = score.score(ROOT / "evals/results" / model)
