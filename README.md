@@ -11,6 +11,10 @@
   <a href="https://yashk3105.github.io/veriledger/"><strong>Try it live: change a number and see it caught</strong></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/yashk3105/veriledger/actions/workflows/tests.yml"><img alt="Tests" src="https://github.com/yashk3105/veriledger/actions/workflows/tests.yml/badge.svg"></a>
+</p>
+
 **For finance, audit and research teams that sign off on figures.** A wrong number in a report looks just like a right one. VeriLedger checks every figure of a draft against the company's annual report and gives a proof for each: the line in the filing and the sum.
 
 - **As accurate as a strong AI reviewer.** An AI reviewer reads the draft and the filings.
