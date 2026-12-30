@@ -1,0 +1,909 @@
+{
+ "draft": {
+  "name": "results-summary.docx",
+  "sha256": "e02c75ba21e2470f58d117a80ddef032553e9cdd607c06625eff69b81d7dadd6",
+  "notes": []
+ },
+ "created": "2026-12-24",
+ "model": "claude-sonnet-5-6",
+ "model_calls": 1,
+ "seal": "2d6fbc9baac506a4fe102c9e6904ab59f97338575511be360d7a27de16caa0ef",
+ "answer": "Don't send it yet: 4 of 11 figures are wrong, 1 needs a person.",
+ "counts": {
+  "found": 11,
+  "wrong": 4,
+  "looks wrong": 0,
+  "needs a person": 1,
+  "looks right": 0,
+  "right": 6,
+  "not checked": 0
+ },
+ "filings": [
+  {
+   "company": "Microsoft",
+   "form": "10-K",
+   "accession": "0001193125-26-323660",
+   "period_end": "2026-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+   "sha256": "ccd2728b0fbe9be93070cb085c55d57acf986acf277ccbc7308d66bcea2f86bd"
+  },
+  {
+   "company": "Microsoft",
+   "form": "10-K",
+   "accession": "0000950170-24-087843",
+   "period_end": "2024-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+   "sha256": "eb377289c9f3bc3ad67bdbbf7d89cb7b4965e3e49ba27e67f9c765d2bf68b312"
+  },
+  {
+   "company": "General Electric",
+   "form": "10-K",
+   "accession": "0000040545-25-000015",
+   "period_end": "2024-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm",
+   "sha256": "63af12ba15e4373f116a1f4a6d47a906e410e595b9a1936fddc30c932a879e75"
+  },
+  {
+   "company": "General Electric",
+   "form": "10-K",
+   "accession": "0000040545-24-000027",
+   "period_end": "2023-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000027/ge-20231231.htm",
+   "sha256": "cd3e545a8a56b7e2c18c795ca0642d577dd4db81193bd2b90b0bfefce537e788"
+  },
+  {
+   "company": "3M",
+   "form": "10-K",
+   "accession": "0000066740-26-000014",
+   "period_end": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm",
+   "sha256": "63e0927decabeb17c4a888db796bc515774092587022391356c77db2a97acfce"
+  },
+  {
+   "company": "3M",
+   "form": "10-K",
+   "accession": "0000066740-25-000006",
+   "period_end": "2024-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674025000006/mmm-20241231.htm",
+   "sha256": "2ebc0fff77d8d5b947b31aacd8bde5420720729fecbee8ba6854e4aebdb83263"
+  },
+  {
+   "company": "Procter & Gamble",
+   "form": "10-K",
+   "accession": "0000080424-26-000103",
+   "period_end": "2026-06-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm",
+   "sha256": "167c7cbfa0411ce0358545b84f975cc180aeeecbddd7122609494c2f4d1cf869"
+  },
+  {
+   "company": "Altria",
+   "form": "10-K",
+   "accession": "0000764180-26-000017",
+   "period_end": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm",
+   "sha256": "91a6a5fd32dd4991a4996ddd997a2c8db69b76d3500031136686f17c50161902"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "form": "10-K",
+   "accession": "0001628280-26-008131",
+   "period_end": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+   "sha256": "828c4ee7756e9d969a42aa4a1b18f546d05414f81259ece4e43524de54b4812e"
+  },
+  {
+   "company": "Apple",
+   "form": "10-K",
+   "accession": "0000320193-26-000026",
+   "period_end": "2026-09-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "sha256": "d66ab4f8f1ad14004021b92f85ca81ccf760563b6363620737e67188ca77513a"
+  },
+  {
+   "company": "TJX",
+   "form": "10-K",
+   "accession": "0000109198-26-000008",
+   "period_end": "2026-01-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm",
+   "sha256": "beabb465773d65df5938ca8c759745d9356dc43a8cfffdb1f75f5d47ff41d3c5"
+  },
+  {
+   "company": "Coca-Cola",
+   "form": "10-K",
+   "accession": "0001628280-26-010047",
+   "period_end": "2025-12-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm",
+   "sha256": "be48f080ff9bdf7537065828a86dacd2373449211de03e5e9761be65dd91544d"
+  }
+ ],
+ "figures": [
+  {
+   "id": 1,
+   "place": "Paragraph 3",
+   "printed": "17.8%",
+   "value": "17.8",
+   "status": "right",
+   "correction": "17.79%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "Microsoft's revenue grew 17.8% to $331.8 billion in fiscal 2026.",
+   "model_says": "Revenue rose from $281,724 million to $331,839 million, which is 17.8%.",
+   "sum": "(331,839/281,724-1)*100 = 17.789",
+   "used": [
+    {
+     "amount": "331,839",
+     "row": "Total revenue",
+     "when": "2026",
+     "report": "Microsoft 10-K for the year to 2026-06-30",
+     "section": "INCOME STATEMENTS",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    },
+    {
+     "amount": "281,724",
+     "row": "Total revenue",
+     "when": "2025",
+     "report": "Microsoft 10-K for the year to 2026-06-30",
+     "section": "INCOME STATEMENTS",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Total revenue | 331,839 | 281,724 | 245,122",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Total revenue",
+         "cells": [
+          "331,839",
+          "281,724",
+          "245,122"
+         ],
+         "used": [
+          0,
+          1
+         ]
+        }
+       ],
+       "corner": "Year Ended June 30,",
+       "heads": [
+        "2026",
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "331839"
+     ],
+     "section": "INCOME STATEMENTS",
+     "filing": "Microsoft 10-K for the year to 2026-06-30",
+     "accession": "0001193125-26-323660",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "place": "Paragraph 3",
+   "printed": "$331.8 billion",
+   "value": "331800000000.0",
+   "status": "right",
+   "correction": "$331.8 billion",
+   "reason": null,
+   "look_at": null,
+   "sentence": "Microsoft's revenue grew 17.8% to $331.8 billion in fiscal 2026.",
+   "model_says": "Fiscal 2026 revenue of $331,839 million rounds to $331.8 billion.",
+   "sum": "331,839/1000 = 331.839",
+   "used": [
+    {
+     "amount": "331,839",
+     "row": "Total revenue",
+     "when": "2026",
+     "report": "Microsoft 10-K for the year to 2026-06-30",
+     "section": "INCOME STATEMENTS",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Total revenue | 331,839 | 281,724 | 245,122",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Total revenue",
+         "cells": [
+          "331,839",
+          "281,724",
+          "245,122"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "Year Ended June 30,",
+       "heads": [
+        "2026",
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "331839"
+     ],
+     "section": "INCOME STATEMENTS",
+     "filing": "Microsoft 10-K for the year to 2026-06-30",
+     "accession": "0001193125-26-323660",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "place": "Paragraph 3",
+   "printed": "$128.5 billion",
+   "value": "128500000000.0",
+   "status": "wrong",
+   "correction": "$155.2 billion",
+   "reason": null,
+   "look_at": null,
+   "sentence": "Operating income for fiscal 2026 was $128.5 billion, and diluted earnings per share were $17.95.",
+   "model_says": "The draft gives fiscal 2025 operating income ($128,528 million) as the fiscal 2026 figure. The printed figure stands in: Operating income under SUMMARY RESULTS OF OPERATIONS, column 2025.",
+   "sum": "155,237/1000 = 155.237",
+   "used": [
+    {
+     "amount": "155,237",
+     "row": "Operating income",
+     "when": "2026",
+     "report": "Microsoft 10-K for the year to 2026-06-30",
+     "section": "INCOME STATEMENTS",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Operating income | 155,237 | 128,528 | 109,433",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Operating income",
+         "cells": [
+          "155,237",
+          "128,528",
+          "109,433"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "Year Ended June 30,",
+       "heads": [
+        "2026",
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "155237"
+     ],
+     "section": "INCOME STATEMENTS",
+     "filing": "Microsoft 10-K for the year to 2026-06-30",
+     "accession": "0001193125-26-323660",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "place": "Paragraph 3",
+   "printed": "$17.95",
+   "value": "17.95",
+   "status": "right",
+   "correction": "$17.95",
+   "reason": null,
+   "look_at": null,
+   "sentence": "Operating income for fiscal 2026 was $128.5 billion, and diluted earnings per share were $17.95.",
+   "model_says": "GAAP diluted earnings per share for fiscal 2026 were $17.95.",
+   "sum": "17.95 = 17.95",
+   "used": [
+    {
+     "amount": "$17.95",
+     "row": "Diluted earnings per share",
+     "when": "2026",
+     "report": "Microsoft 10-K for the year to 2026-06-30",
+     "section": "NON-GAAP FINANCIAL MEASURES",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Diluted earnings per share | $17.95 | $13.64 | $11.80 | 32% | 16%",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Diluted earnings per share",
+         "cells": [
+          "$17.95",
+          "$13.64",
+          "$11.80",
+          "32%",
+          "16%"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "(In millions, except percentages and per share amounts)",
+       "heads": [
+        "2026",
+        "2025",
+        "2024",
+        "Percentage Change 2026 Versus 2025",
+        "Percentage Change 2025 Versus 2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "17.95"
+     ],
+     "section": "NON-GAAP FINANCIAL MEASURES",
+     "filing": "Microsoft 10-K for the year to 2026-06-30",
+     "accession": "0001193125-26-323660",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "place": "Paragraph 4",
+   "printed": "51.5%",
+   "value": "51.5",
+   "status": "right",
+   "correction": "51.47%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "The United States accounted for 51.5% of Microsoft's revenue in fiscal 2026, going by the country table in the segment note.",
+   "model_says": "U.S. revenue of $170,794 million is 51.5% of the $331,839 million total.",
+   "sum": "170,794/331,839*100 = 51.469",
+   "used": [
+    {
+     "amount": "$170,794",
+     "row": "United States (a)",
+     "when": "2026",
+     "report": "Microsoft 10-K for the year to 2026-06-30",
+     "section": "NOTE 18 — SEGMENT INFORMATION AND GEOGRAPHIC DATA",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    },
+    {
+     "amount": "$331,839",
+     "row": "Total",
+     "when": "2026",
+     "report": "Microsoft 10-K for the year to 2026-06-30",
+     "section": "NOTE 18 — SEGMENT INFORMATION AND GEOGRAPHIC DATA",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "United States (a) | $170,794 | $144,546 | $124,704",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "United States (a)",
+         "cells": [
+          "$170,794",
+          "$144,546",
+          "$124,704"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "Year Ended June 30,",
+       "heads": [
+        "2026",
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "170794"
+     ],
+     "section": "NOTE 18 — SEGMENT INFORMATION AND GEOGRAPHIC DATA",
+     "filing": "Microsoft 10-K for the year to 2026-06-30",
+     "accession": "0001193125-26-323660",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    },
+    {
+     "quote": "Total | $331,839 | $281,724 | $245,122",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Total",
+         "cells": [
+          "$331,839",
+          "$281,724",
+          "$245,122"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "Year Ended June 30,",
+       "heads": [
+        "2026",
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "331839"
+     ],
+     "section": "NOTE 18 — SEGMENT INFORMATION AND GEOGRAPHIC DATA",
+     "filing": "Microsoft 10-K for the year to 2026-06-30",
+     "accession": "0001193125-26-323660",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "place": "Paragraph 4",
+   "printed": "$150 billion",
+   "value": "150000000000",
+   "status": "needs a person",
+   "correction": null,
+   "reason": "The filings here don't settle it.",
+   "look_at": null,
+   "sentence": "We assume that Microsoft's capital spending will exceed $150 billion in fiscal 2027.",
+   "model_says": "This is the authors' own assumption about fiscal 2027, which these filings can't settle.",
+   "sum": null,
+   "used": [],
+   "sources": []
+  },
+  {
+   "id": 7,
+   "place": "Paragraph 6",
+   "printed": "$240 million",
+   "value": "240000000",
+   "status": "wrong",
+   "correction": "$2,400 million",
+   "reason": null,
+   "look_at": null,
+   "sentence": "P&G's long-lived assets in the United States exceeded those abroad by $240 million at June 30, 2026.",
+   "model_says": "The difference between $13.9 billion and $11.5 billion is about $2.4 billion, so the draft is out by a factor of ten (the filing's inputs are rounded to $0.1 billion).",
+   "sum": "(13.9-11.5)*1000 = 2,400",
+   "used": [
+    {
+     "amount": "$13.9",
+     "row": "United States",
+     "when": "2026",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "amount": "$11.5",
+     "row": "International",
+     "when": "2026",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT INFORMATION",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "United States | $13.9 | $12.6 | $12.0",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "United States",
+         "cells": [
+          "$13.9",
+          "$12.6",
+          "$12.0"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "Fiscal years ended June 30",
+       "heads": [
+        "2026",
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "13.9"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "quote": "International | $11.5 | $11.3 | $10.2",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "International",
+         "cells": [
+          "$11.5",
+          "$11.3",
+          "$10.2"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "Fiscal years ended June 30",
+       "heads": [
+        "2026",
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "11.5"
+     ],
+     "section": "SEGMENT INFORMATION",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "place": "Paragraph 6",
+   "printed": "27.5%",
+   "value": "27.5",
+   "status": "wrong",
+   "correction": "27.1%",
+   "reason": null,
+   "look_at": null,
+   "sentence": "On the Core basis, P&G's selling, general and administrative expense was 27.5% of net sales in fiscal 2026.",
+   "model_says": "27.5% is the GAAP ratio, whereas Core SG&A of $23,608 million is 27.1% of net sales.",
+   "sum": "23,608/87,032*100 = 27.126",
+   "used": [
+    {
+     "amount": "23,608",
+     "row": "Selling, general and administrative expense",
+     "when": "Core (Non-GAAP)",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "SEGMENT RESULTS",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "amount": "$87,032",
+     "row": "NET SALES",
+     "when": "2026",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "Consolidated Statements of Earnings",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Selling, general and administrative expense | 23,922 | (313) | — | 23,608",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Selling, general and administrative expense",
+         "cells": [
+          "23,922",
+          "(313)",
+          "—",
+          "23,608"
+         ],
+         "used": [
+          3
+         ]
+        }
+       ],
+       "corner": "Fiscal Year Ended June 30, 2026",
+       "heads": [
+        "As Reported (GAAP)",
+        "Incremental Restructuring",
+        "Glad Joint Venture Agreement",
+        "Core (Non-GAAP)"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "23608"
+     ],
+     "section": "SEGMENT RESULTS",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    },
+    {
+     "quote": "NET SALES | $87,032 | $84,284 | $84,039",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "NET SALES",
+         "cells": [
+          "$87,032",
+          "$84,284",
+          "$84,039"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "Amounts in millions except per share amounts; fiscal years ended June 30",
+       "heads": [
+        "2026",
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "87032"
+     ],
+     "section": "Consolidated Statements of Earnings",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "place": "Table 1, row 2, column 2",
+   "printed": "$87,032",
+   "value": "87032000000",
+   "status": "right",
+   "correction": "$87,032",
+   "reason": null,
+   "look_at": null,
+   "sentence": "$87,032",
+   "model_says": "Fiscal 2026 net sales were $87,032 million.",
+   "sum": "87,032 = 87,032",
+   "used": [
+    {
+     "amount": "$87,032",
+     "row": "NET SALES",
+     "when": "2026",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "Consolidated Statements of Earnings",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "NET SALES | $87,032 | $84,284 | $84,039",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "NET SALES",
+         "cells": [
+          "$87,032",
+          "$84,284",
+          "$84,039"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "Amounts in millions except per share amounts; fiscal years ended June 30",
+       "heads": [
+        "2026",
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "87032"
+     ],
+     "section": "Consolidated Statements of Earnings",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "place": "Table 1, row 3, column 2",
+   "printed": "19,565",
+   "value": "19565000000",
+   "status": "wrong",
+   "correction": "19,556",
+   "reason": null,
+   "look_at": null,
+   "sentence": "19,565",
+   "model_says": "The last two digits are transposed: the filing shows 19,556, not 19,565.",
+   "sum": "19,556 = 19,556",
+   "used": [
+    {
+     "amount": "19,556",
+     "row": "TOTAL OPERATING ACTIVITIES",
+     "when": "2026",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "Consolidated Statements of Cash Flows",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "TOTAL OPERATING ACTIVITIES | 19,556 | 17,817 | 19,846",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "TOTAL OPERATING ACTIVITIES",
+         "cells": [
+          "19,556",
+          "17,817",
+          "19,846"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "Amounts in millions; fiscal years ended June 30",
+       "heads": [
+        "2026",
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "19556"
+     ],
+     "section": "Consolidated Statements of Cash Flows",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "place": "Table 1, row 4, column 2",
+   "printed": "10,232",
+   "value": "10232000000",
+   "status": "right",
+   "correction": "10,232",
+   "reason": null,
+   "look_at": null,
+   "sentence": "10,232",
+   "model_says": "Dividends to shareholders in fiscal 2026 were $10,232 million.",
+   "sum": "abs(-10,232) = 10,232",
+   "used": [
+    {
+     "amount": "(10,232)",
+     "row": "Dividends to shareholders",
+     "when": "2026",
+     "report": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "section": "Consolidated Statements of Cash Flows",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ],
+   "sources": [
+    {
+     "quote": "Dividends to shareholders | (10,232) | (9,872) | (9,312)",
+     "tables": [
+      {
+       "rows": [
+        {
+         "label": "Dividends to shareholders",
+         "cells": [
+          "(10,232)",
+          "(9,872)",
+          "(9,312)"
+         ],
+         "used": [
+          0
+         ]
+        }
+       ],
+       "corner": "Amounts in millions; fiscal years ended June 30",
+       "heads": [
+        "2026",
+        "2025",
+        "2024"
+       ],
+       "problem": null
+      }
+     ],
+     "values": [
+      "10232"
+     ],
+     "section": "Consolidated Statements of Cash Flows",
+     "filing": "Procter & Gamble 10-K for the year to 2026-06-30",
+     "accession": "0000080424-26-000103",
+     "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+    }
+   ]
+  }
+ ],
+ "no_figures": [
+  {
+   "place": "Heading “Results summary: Microsoft and Procter & Gamble, fiscal 2026”",
+   "printed": "2026",
+   "reason": "a year"
+  },
+  {
+   "place": "Paragraph 3",
+   "printed": "2026",
+   "reason": "a year"
+  },
+  {
+   "place": "Paragraph 3",
+   "printed": "2026",
+   "reason": "a year"
+  },
+  {
+   "place": "Paragraph 4",
+   "printed": "2026",
+   "reason": "a year"
+  },
+  {
+   "place": "Paragraph 4",
+   "printed": "2027",
+   "reason": "a year"
+  },
+  {
+   "place": "Paragraph 6",
+   "printed": "June 30, 2026",
+   "reason": "part of a date"
+  },
+  {
+   "place": "Paragraph 6",
+   "printed": "2026",
+   "reason": "a year"
+  },
+  {
+   "place": "Table 1, row 1, column 2",
+   "printed": "2026",
+   "reason": "a year"
+  }
+ ]
+}

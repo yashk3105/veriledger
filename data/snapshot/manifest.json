@@ -1,0 +1,234 @@
+{
+ "filings": [
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "cik": 789019,
+   "form": "10-K",
+   "accession": "0001193125-26-323660",
+   "period_end": "2026-06-30",
+   "filed": "2026-07-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+   "fetched_at": "2026-12-23T05:23:15Z",
+   "file": "0001193125-26-323660.htm.gz",
+   "sha256": "ccd2728b0fbe9be93070cb085c55d57acf986acf277ccbc7308d66bcea2f86bd"
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "cik": 789019,
+   "form": "10-K",
+   "accession": "0000950170-24-087843",
+   "period_end": "2024-06-30",
+   "filed": "2024-07-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+   "fetched_at": "2026-12-23T05:33:25Z",
+   "file": "0000950170-24-087843.htm.gz",
+   "sha256": "eb377289c9f3bc3ad67bdbbf7d89cb7b4965e3e49ba27e67f9c765d2bf68b312"
+  },
+  {
+   "ticker": "GE",
+   "company": "General Electric",
+   "cik": 40545,
+   "form": "10-K",
+   "accession": "0000040545-25-000015",
+   "period_end": "2024-12-31",
+   "filed": "2025-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054525000015/ge-20241231.htm",
+   "fetched_at": "2026-12-23T05:33:26Z",
+   "file": "0000040545-25-000015.htm.gz",
+   "sha256": "63af12ba15e4373f116a1f4a6d47a906e410e595b9a1936fddc30c932a879e75"
+  },
+  {
+   "ticker": "GE",
+   "company": "General Electric",
+   "cik": 40545,
+   "form": "10-K",
+   "accession": "0000040545-24-000027",
+   "period_end": "2023-12-31",
+   "filed": "2024-02-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000027/ge-20231231.htm",
+   "fetched_at": "2026-12-23T05:33:27Z",
+   "file": "0000040545-24-000027.htm.gz",
+   "sha256": "cd3e545a8a56b7e2c18c795ca0642d577dd4db81193bd2b90b0bfefce537e788"
+  },
+  {
+   "ticker": "MMM",
+   "company": "3M",
+   "cik": 66740,
+   "form": "10-K",
+   "accession": "0000066740-26-000014",
+   "period_end": "2025-12-31",
+   "filed": "2026-02-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm",
+   "fetched_at": "2026-12-23T05:33:28Z",
+   "file": "0000066740-26-000014.htm.gz",
+   "sha256": "63e0927decabeb17c4a888db796bc515774092587022391356c77db2a97acfce"
+  },
+  {
+   "ticker": "MMM",
+   "company": "3M",
+   "cik": 66740,
+   "form": "10-K",
+   "accession": "0000066740-25-000006",
+   "period_end": "2024-12-31",
+   "filed": "2025-02-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674025000006/mmm-20241231.htm",
+   "fetched_at": "2026-12-23T05:33:46Z",
+   "file": "0000066740-25-000006.htm.gz",
+   "sha256": "2ebc0fff77d8d5b947b31aacd8bde5420720729fecbee8ba6854e4aebdb83263"
+  },
+  {
+   "ticker": "PG",
+   "company": "Procter & Gamble",
+   "cik": 80424,
+   "form": "10-K",
+   "accession": "0000080424-26-000103",
+   "period_end": "2026-06-30",
+   "filed": "2026-08-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm",
+   "fetched_at": "2026-12-23T05:33:47Z",
+   "file": "0000080424-26-000103.htm.gz",
+   "sha256": "167c7cbfa0411ce0358545b84f975cc180aeeecbddd7122609494c2f4d1cf869"
+  },
+  {
+   "ticker": "MO",
+   "company": "Altria",
+   "cik": 764180,
+   "form": "10-K",
+   "accession": "0000764180-26-000017",
+   "period_end": "2025-12-31",
+   "filed": "2026-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000017/mo-20251231.htm",
+   "fetched_at": "2026-12-23T05:33:48Z",
+   "file": "0000764180-26-000017.htm.gz",
+   "sha256": "91a6a5fd32dd4991a4996ddd997a2c8db69b76d3500031136686f17c50161902"
+  },
+  {
+   "ticker": "JPM",
+   "company": "JPMorgan Chase",
+   "cik": 19617,
+   "form": "10-K",
+   "accession": "0001628280-26-008131",
+   "period_end": "2025-12-31",
+   "filed": "2026-02-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+   "fetched_at": "2026-12-23T05:33:49Z",
+   "file": "0001628280-26-008131.htm.gz",
+   "sha256": "828c4ee7756e9d969a42aa4a1b18f546d05414f81259ece4e43524de54b4812e"
+  },
+  {
+   "ticker": "AAPL",
+   "company": "Apple",
+   "cik": 320193,
+   "form": "10-K",
+   "accession": "0000320193-26-000026",
+   "period_end": "2026-09-26",
+   "filed": "2026-11-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "fetched_at": "2026-12-23T05:33:50Z",
+   "file": "0000320193-26-000026.htm.gz",
+   "sha256": "d66ab4f8f1ad14004021b92f85ca81ccf760563b6363620737e67188ca77513a"
+  },
+  {
+   "ticker": "TJX",
+   "company": "TJX",
+   "cik": 109198,
+   "form": "10-K",
+   "accession": "0000109198-26-000008",
+   "period_end": "2026-01-31",
+   "filed": "2026-03-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm",
+   "fetched_at": "2026-12-23T05:33:51Z",
+   "file": "0000109198-26-000008.htm.gz",
+   "sha256": "beabb465773d65df5938ca8c759745d9356dc43a8cfffdb1f75f5d47ff41d3c5"
+  },
+  {
+   "ticker": "KO",
+   "company": "Coca-Cola",
+   "cik": 21344,
+   "form": "10-K",
+   "accession": "0001628280-26-010047",
+   "period_end": "2025-12-31",
+   "filed": "2026-02-20",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm",
+   "fetched_at": "2026-12-23T05:33:52Z",
+   "file": "0001628280-26-010047.htm.gz",
+   "sha256": "be48f080ff9bdf7537065828a86dacd2373449211de03e5e9761be65dd91544d"
+  }
+ ],
+ "companyfacts": [
+  {
+   "ticker": "MSFT",
+   "cik": 789019,
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+   "fetched_at": "2026-12-23T05:27:10Z",
+   "file": "companyfacts-MSFT.json.gz",
+   "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea"
+  },
+  {
+   "ticker": "GE",
+   "cik": 40545,
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000040545.json",
+   "fetched_at": "2026-12-23T05:27:11Z",
+   "file": "companyfacts-GE.json.gz",
+   "sha256": "95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216"
+  },
+  {
+   "ticker": "MMM",
+   "cik": 66740,
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000066740.json",
+   "fetched_at": "2026-12-23T05:27:11Z",
+   "file": "companyfacts-MMM.json.gz",
+   "sha256": "f386e2155c94359b4e3f3a688c4b1d008d8082be0f87279cea40c15d6a04d209"
+  },
+  {
+   "ticker": "PG",
+   "cik": 80424,
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000080424.json",
+   "fetched_at": "2026-12-23T05:33:53Z",
+   "file": "companyfacts-PG.json.gz",
+   "sha256": "c6ae61e012a2b4aadeaa49400847842dd637a4a4a03cbdf4dfff27dffd78f8d1"
+  },
+  {
+   "ticker": "MO",
+   "cik": 764180,
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764180.json",
+   "fetched_at": "2026-12-23T05:33:54Z",
+   "file": "companyfacts-MO.json.gz",
+   "sha256": "2c194634e0179023c99350e13ead15781d92091708f1886a3755f1eea70a01ad"
+  },
+  {
+   "ticker": "JPM",
+   "cik": 19617,
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
+   "fetched_at": "2026-12-23T05:33:55Z",
+   "file": "companyfacts-JPM.json.gz",
+   "sha256": "2646d08c0ed9fd36522ff85570c4c4018b291fde9f45c65cf8d7f1e3d8ec3179"
+  },
+  {
+   "ticker": "AAPL",
+   "cik": 320193,
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
+   "fetched_at": "2026-12-23T05:33:56Z",
+   "file": "companyfacts-AAPL.json.gz",
+   "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad"
+  },
+  {
+   "ticker": "TJX",
+   "cik": 109198,
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000109198.json",
+   "fetched_at": "2026-12-23T05:33:57Z",
+   "file": "companyfacts-TJX.json.gz",
+   "sha256": "1eabbb0bafa52957d9fca626970501dbbe5a2b663fec8b10de72cfa76e872e1d"
+  },
+  {
+   "ticker": "KO",
+   "cik": 21344,
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021344.json",
+   "fetched_at": "2026-12-23T05:33:59Z",
+   "file": "companyfacts-KO.json.gz",
+   "sha256": "87a4173fcd3d662d18d19e0e885095aa5e3812b74c54d1ee55808ff1540a8081"
+  }
+ ]
+}
